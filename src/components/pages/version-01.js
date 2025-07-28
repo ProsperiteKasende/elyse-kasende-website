@@ -2,6 +2,7 @@ import React from "react";
 import Achieve from "../achieve";
 import Achievement from "../achievement";
 import AuthorV2 from "../authorv2";
+import AuthorV3 from "../authorv3";
 import Booksv2 from "../booksv2";
 import Chapter from "../chapter";
 import ChapterPreview from "../chapter-preview";
@@ -24,20 +25,20 @@ const Version01 = ({header, footer}) => {
     <>
      <Header header={header} />
       <Hero isBg="yes" />
-      <Achieve isBg="" />
-      <Chapter isBg="yes" />
+      {/* <Achieve isBg="" /> */}
       <ChapterPreview isBg="" />
-      <Pricing isBg="yes" />
-      <Gallery isBg="" />
+      <AuthorV3 isBg="" />
+      <Chapter isBg="yes" />
+      {/* <Pricing isBg="yes" /> */}
+      {/* <Gallery isBg="" /> */}
       <Cta isBg="yes" />
-      <AuthorV2 isBg="" />
-      <Achievement isBg="yes" />
-      <FunFacts isBg=""/>
-      <Booksv2 isBg="yes" />
-      <Ctav5 isBg=""/>
-      <Testimonial isBg="yes" />
-      <Ctav4 isBg="" />
-      <Contact isBg="" />
+      {/* <Achievement isBg="yes" /> */}
+      {/* <FunFacts isBg=""/> */}
+      {/* <Booksv2 isBg="yes" /> */}
+      {/* <Ctav5 isBg=""/> */}
+      {/* <Testimonial isBg="yes" /> */}
+      {/* <Ctav4 isBg="" /> */}
+      {/* <Contact isBg="" /> */}
       <Footer  isBg="yes" menu={menu} />
     </>
   );
