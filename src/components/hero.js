@@ -76,7 +76,7 @@ const Hero = ({ isBg }) => {
               </div>
               <h1 className="display-4 mb-4 text-capitalize">{herov1.title}</h1>
               <p className="text-muted mb-5 fs-5">{herov1.description}</p>
-              <MailchimpSubscribe
+              {/* <MailchimpSubscribe
                 url={mailchimpLink.link}
                 render={({ subscribe, status, message }) => (
                   <SubscribeForm
@@ -87,7 +87,7 @@ const Hero = ({ isBg }) => {
 
                 )}
 
-              />
+              /> */}
               
             </div>
           </div>

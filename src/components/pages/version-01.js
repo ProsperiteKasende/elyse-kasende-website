@@ -5,6 +5,7 @@ import AuthorV2 from "../authorv2";
 import AuthorV3 from "../authorv3";
 import Booksv2 from "../booksv2";
 import Chapter from "../chapter";
+import ChapterCopy from "../chapter-copy";
 import ChapterPreview from "../chapter-preview";
 import Contact from "../contact";
 import Ctav4 from "../ctav4";
@@ -28,7 +29,8 @@ const Version01 = ({header, footer}) => {
       {/* <Achieve isBg="" /> */}
       <ChapterPreview isBg="" />
       <AuthorV3 isBg="" />
-      <Chapter isBg="yes" />
+      {/* <Chapter isBg="yes" /> */}
+      <ChapterCopy isBg="yes" />
       {/* <Pricing isBg="yes" /> */}
       {/* <Gallery isBg="" /> */}
       <Cta isBg="yes" />

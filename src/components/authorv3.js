@@ -12,7 +12,7 @@ const Authorv3 = ({isBg}) => {
             className="col-lg-6"
             data-aos="fade-right"
             data-aos-duration="1000"
-            data-aos-delay="200"
+            data-aos-delay="500"
           >
             <div className="author-image">
               <img className="img-fluid" src={authorv3.image} alt={authorv3.title} />
@@ -22,7 +22,7 @@ const Authorv3 = ({isBg}) => {
             className="col-lg-6"
             data-aos="fade-left"
             data-aos-duration="1000"
-            data-aos-delay="200"
+            data-aos-delay="500"
           >
             <div className="authorv3__content">
               <div className="authorv3__content--badge">
