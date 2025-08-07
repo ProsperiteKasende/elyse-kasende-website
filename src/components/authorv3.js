@@ -32,7 +32,7 @@ const Authorv3 = ({isBg}) => {
               <p className="m-30px-b text-muted fs-5">{authorv3.text}</p>
               <p className="m-30px-b">{authorv3.description}</p>
               <a
-                  href="/"
+                  href="/author"
                   className="smooth button button__primary me-3"
                 >
                   <span>{authorv3.btnText}</span>

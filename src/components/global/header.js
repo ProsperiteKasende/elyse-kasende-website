@@ -80,20 +80,28 @@ const Header = ({ header }) => {
                     </li>
                   ) : (
                     <li className="nav-item" key={i}>
-                      <Link
-                        activeClass="active"
-                        className="benefits nav-link"
-                        to={`${data.link}`}
-                        spy={true}
-                        isDynamic={false}
-                        hashSpy={false}
-                        spyThrottle={500}
-                        smooth={true}
-                        duration={500}
-                        offset={-60}
-                      >
-                        {data.title}
-                      </Link>
+                      {data.link.startsWith("/") ? (
+                        // Route link
+                        <PageLink to={data.link} className="nav-link">
+                          {data.title}
+                        </PageLink>
+                      ) : (
+                        // Scroll link
+                        <Link
+                          activeClass="active"
+                          className="benefits nav-link"
+                          to={`${data.link}`}
+                          spy={true}
+                          isDynamic={false}
+                          hashSpy={false}
+                          spyThrottle={500}
+                          smooth={true}
+                          duration={500}
+                          offset={-60}
+                        >
+                          {data.title}
+                        </Link>
+                      )}
                     </li>
                   )
                 )}

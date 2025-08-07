@@ -7,27 +7,27 @@
         "isDropdown": false
       },
       {
-        "link": "/author",
+        "link": "author",
         "title": "Author",
         "isDropdown": false
       },
       {
-        "link": "chapters",
+        "link": "books",
         "title": "Books",
         "isDropdown": false
       },
       {
-        "link": "pricing",
+        "link": "characters",
         "title": "Characters",
         "isDropdown": false
       },
       {
-        "link": "author",
+        "link": "quiz",
         "title": "Quiz",
         "isDropdown": false
       },
       {
-        "link": "achievements",
+        "link": "events",
         "title": "Events",
         "isDropdown": false
       }
