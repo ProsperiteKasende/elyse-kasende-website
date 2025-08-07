@@ -12,7 +12,7 @@ const Authorv3 = ({isBg}) => {
             className="col-lg-6"
             data-aos="fade-right"
             data-aos-duration="1000"
-            data-aos-delay="500"
+            data-aos-delay="300"
           >
             <div className="author-image">
               <img className="img-fluid" src={authorv3.image} alt={authorv3.title} />
@@ -22,7 +22,7 @@ const Authorv3 = ({isBg}) => {
             className="col-lg-6"
             data-aos="fade-left"
             data-aos-duration="1000"
-            data-aos-delay="500"
+            data-aos-delay="300"
           >
             <div className="authorv3__content">
               <div className="authorv3__content--badge">
@@ -31,7 +31,13 @@ const Authorv3 = ({isBg}) => {
               <h3 className="display-5 mb-0">{authorv3.title}</h3>
               <p className="m-30px-b text-muted fs-5">{authorv3.text}</p>
               <p className="m-30px-b">{authorv3.description}</p>
-              <ul className="social-icon mt-3">
+              <a
+                  href="/"
+                  className="smooth button button__primary me-3"
+                >
+                  <span>{authorv3.btnText}</span>
+                </a>
+              {/* <ul className="social-icon mt-3">
                 {socialLink.facebook === "" ? (
                   ""
                 ) : (
@@ -107,7 +113,7 @@ const Authorv3 = ({isBg}) => {
                     </a>
                   </li>
                 )}
-              </ul>
+              </ul> */}
             </div>
           </div>
         </div>

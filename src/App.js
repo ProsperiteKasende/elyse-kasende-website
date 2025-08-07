@@ -10,6 +10,7 @@ import Version06 from "./components/pages/version-06";
 import AOS from "aos";
 import { useEffect } from "react";
 import "./assets/css/aos.css";
+import Author from "./components/pages/author";
 import AllBlog from "./components/pages/all-blog";
 import AllEvent from "./components/pages/all-event";
 import BlogLeftSidebar from "./components/pages/blog-left-sidebar";
@@ -51,6 +52,7 @@ function App() {
             path="single-blog"
             element={<SingleBlog headerv3={headerv3} footer={footer} />}
           />
+          <Route path="author" element={<Author headerv3={headerv3} footer={footer} />} />
           <Route path="all-blog" element={<AllBlog headerv3={headerv3} footer={footer} />} />
           <Route
             path="single-event"

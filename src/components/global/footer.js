@@ -9,12 +9,12 @@ const Footer = ({ menu, isBg }) => {
 
   return (
     <>
-      <CtaV3 />
+      {/* <CtaV3 /> */}
       <footer
         className={`footer overflow-hidden ${isBg === "yes" ? "bg-one" : ""}`}
       >
         <div className="container">
-          <div className="footer__top m-50px-t m-50px-b">
+          <div className="footer__top m-70px-t m-50px-b">
             <div className="row">
               <div className="col-lg-3 d-flex justify-content-center align-items-center mb-3 mb-lg-0 justify-content-lg-start">
                 <a href="/">
