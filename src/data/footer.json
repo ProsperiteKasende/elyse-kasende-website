@@ -10,27 +10,27 @@
         "isDropdown": false
       },
       {
-        "link": "benefits",
+        "link": "preview",
+        "title": "Books",
+        "isDropdown": false
+      },
+      {
+        "link": "/author",
         "title": "Author",
         "isDropdown": false
       },
       {
         "link": "chapters",
-        "title": "Books",
-        "isDropdown": false
-      },
-      {
-        "link": "pricing",
         "title": "Characters",
         "isDropdown": false
       },
       {
-        "link": "author",
+        "link": "quiz",
         "title": "Quiz",
         "isDropdown": false
       },
       {
-        "link": "achievements",
+        "link": "/all-event",
         "title": "Events",
         "isDropdown": false
       }

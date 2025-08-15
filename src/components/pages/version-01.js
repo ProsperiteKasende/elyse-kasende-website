@@ -24,7 +24,7 @@ const Version01 = ({header, footer}) => {
 
   return (
     <>
-     <Header header={header} />
+      <Header header={header} />
       <Hero isBg="yes" />
       {/* <Achieve isBg="" /> */}
       <ChapterPreview isBg="" />
@@ -41,9 +41,9 @@ const Version01 = ({header, footer}) => {
       {/* <Testimonial isBg="yes" /> */}
       {/* <Ctav4 isBg="" /> */}
       {/* <Contact isBg="" /> */}
-      <Footer  isBg="yes" menu={menu} />
+      <Footer isBg="yes" menu={menu} />
     </>
   );
-}
+};
 
 export default Version01;

@@ -7,17 +7,17 @@
         "isDropdown": false
       },
       {
+        "link": "preview",
+        "title": "Books",
+        "isDropdown": false
+      },
+      {
         "link": "author",
         "title": "Author",
         "isDropdown": false
       },
       {
-        "link": "books",
-        "title": "Books",
-        "isDropdown": false
-      },
-      {
-        "link": "characters",
+        "link": "chapters",
         "title": "Characters",
         "isDropdown": false
       },
@@ -27,7 +27,7 @@
         "isDropdown": false
       },
       {
-        "link": "events",
+        "link": "/all-event",
         "title": "Events",
         "isDropdown": false
       }

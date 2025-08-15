@@ -1,11 +1,12 @@
 import React from "react";
 import CtaV3 from "../ctav3";
 import data from "../../data/footer.json";
-import { Link } from "react-scroll";
-import { siteLogo, socialLink } from "../../global";
+import {Link} from "react-scroll";
+import {siteLogo, socialLink} from "../../global";
+import {Link as PageLink} from "react-router-dom";
 
-const Footer = ({ menu, isBg }) => {
-  const { footer } = data;
+const Footer = ({menu, isBg}) => {
+  const {footer} = data;
 
   return (
     <>
@@ -26,20 +27,27 @@ const Footer = ({ menu, isBg }) => {
                 <ul className="footer__menu">
                   {menu?.map((data, i) => (
                     <li key={i}>
-                      <Link
-                        activeClass="active"
-                        className="benefits"
-                        to={`${data.link}`}
-                        spy={true}
-                        smooth={true}
-                        duration={500}
-                        role="button"
-                        data-bs-toggle="dropdown"
-                        aria-expanded="false"
-                        offset={-60}
-                      >
-                        {data.title}
-                      </Link>
+                      {data.link.startsWith("/") ? (
+                        // Route link
+                        <PageLink to={data.link} className="nav-link">
+                          {data.title}
+                        </PageLink>
+                      ) : (
+                        <Link
+                          activeClass="active"
+                          className="benefits"
+                          to={`${data.link}`}
+                          spy={true}
+                          smooth={true}
+                          duration={500}
+                          role="button"
+                          data-bs-toggle="dropdown"
+                          aria-expanded="false"
+                          offset={-60}
+                        >
+                          {data.title}
+                        </Link>
+                      )}
                     </li>
                   ))}
                 </ul>
@@ -138,7 +146,10 @@ const Footer = ({ menu, isBg }) => {
                     width="20"
                     height="20"
                   />
-                  by <a href="https://themeforest.net/user/themeatelier">{footer.name}</a>
+                  by{" "}
+                  <a href="https://themeforest.net/user/themeatelier">
+                    {footer.name}
+                  </a>
                 </p>
               </div>
             </div>
