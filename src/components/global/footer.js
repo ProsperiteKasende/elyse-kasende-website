@@ -29,7 +29,15 @@ const Footer = ({menu, isBg}) => {
                     <li key={i}>
                       {data.link.startsWith("/") ? (
                         // Route link
-                        <PageLink to={data.link} className="nav-link">
+                        <PageLink
+                          activeClass="active"
+                          className="benefits"
+                          to={`${data.link}`}
+                          role="button"
+                          data-bs-toggle="dropdown"
+                          aria-expanded="false"
+                          offset={-60}
+                        >
                           {data.title}
                         </PageLink>
                       ) : (
