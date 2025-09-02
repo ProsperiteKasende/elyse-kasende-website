@@ -10,7 +10,7 @@
         "isDropdown": false
       },
       {
-        "link": "preview",
+        "link": "/all-blog",
         "title": "Books",
         "isDropdown": false
       },
@@ -37,36 +37,34 @@
     ],
     "menuv2": [
       {
-        "link": "hero",
-        "title": "Home"
+        "link": "/",
+        "title": "Home",
+        "isDropdown": false
       },
       {
-        "link": "about",
-        "title": "About"
+        "link": "/all-blog",
+        "title": "Books",
+        "isDropdown": false
       },
       {
-        "link": "books",
-        "title": "Books"
+        "link": "/author",
+        "title": "Author",
+        "isDropdown": false
       },
       {
-        "link": "achievements",
-        "title": "Achievement"
+        "link": "chapters",
+        "title": "Characters",
+        "isDropdown": false
       },
       {
-        "link": "events",
-        "title": "Events"
+        "link": "quiz",
+        "title": "Quiz",
+        "isDropdown": false
       },
       {
-        "link": "reviews",
-        "title": "Testimonial"
-      },
-      {
-        "link": "blog",
-        "title": "Blog"
-      },
-      {
-        "link": "contact",
-        "title": "Contact"
+        "link": "/all-event",
+        "title": "Events",
+        "isDropdown": false
       }
     ],
     "menuv3": [

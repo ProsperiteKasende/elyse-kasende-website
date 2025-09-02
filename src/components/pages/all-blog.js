@@ -4,16 +4,15 @@ import Footer from "../global/footer";
 import Breadcrumbs from "../breadcrumbs";
 import AllBlogs from "../all-blogs";
 
-const AllBlog = ({ headerv3, footer }) => {
-  const { menuv3 } = footer;
-
+const AllBlog = ({headerv3, footer}) => {
+  const {menuv2} = footer;
 
   return (
     <>
       <Header header={headerv3} />
       <Breadcrumbs isBg="yes" title="All blog" />
       <AllBlogs isBg="" />
-      <Footer isBg="yes" menu={menuv3} />
+      <Footer isBg="yes" menu={menuv2} />
     </>
   );
 };

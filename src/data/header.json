@@ -144,7 +144,7 @@
         "isDropdown": false
       },
       {
-        "link": "chapters",
+        "link": "/all-blog",
         "title": "Books",
         "isDropdown": false
       },
@@ -159,7 +159,7 @@
         "isDropdown": false
       },
       {
-        "link": "achievements",
+        "link": "/all-event",
         "title": "Events",
         "isDropdown": false
       }

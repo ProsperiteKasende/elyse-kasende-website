@@ -4,15 +4,15 @@ import Footer from "../global/footer";
 import Header from "../global/header";
 import SingleEvents from "../single-events";
 
-const SingleEvent = ({ headerv3, footer }) => {
-  const { menuv3 } = footer;
+const SingleEvent = ({headerv3, footer}) => {
+  const {menuv2} = footer;
 
   return (
     <>
       <Header header={headerv3} />
       <Breadcrumbs isBg="yes" title="Single event" />
-      <SingleEvents isBg=""/>
-      <Footer isBg="yes" menu={menuv3} />
+      <SingleEvents isBg="" />
+      <Footer isBg="yes" menu={menuv2} />
     </>
   );
 };

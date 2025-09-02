@@ -6,7 +6,7 @@ import AllBlogs from "../all-blogs";
 import AuthorV2 from "../authorv2";
 
 const Author = ({headerv3, footer}) => {
-  const {menuv3} = footer;
+  const {menuv2} = footer;
 
   return (
     <>
@@ -14,7 +14,7 @@ const Author = ({headerv3, footer}) => {
       <Breadcrumbs isBg="yes" title="Meet the Author" />
       {/* <AllBlogs isBg="" /> */}
       <AuthorV2 isBg="" />
-      <Footer isBg="yes" menu={menuv3} />
+      <Footer isBg="yes" menu={menuv2} />
     </>
   );
 };
