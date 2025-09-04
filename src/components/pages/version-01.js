@@ -9,6 +9,7 @@ import ChapterCopy from "../chapter-copy";
 import ChapterPreview from "../chapter-preview";
 import Contact from "../contact";
 import Ctav4 from "../ctav4";
+import Ctav4Copy from "../ctav4Copy";
 import Ctav5 from "../ctav5";
 import FunFacts from "../fun-facts";
 import Footer from "../global/footer";
@@ -28,9 +29,11 @@ const Version01 = ({header, footer}) => {
       <Hero isBg="yes" />
       {/* <Achieve isBg="" /> */}
       <ChapterPreview isBg="" />
-      <AuthorV3 isBg="" />
       {/* <Chapter isBg="yes" /> */}
-      <ChapterCopy isBg="yes" />
+      {/* <Ctav4 isBg="" /> */}
+      <Ctav4Copy isBg="" />
+      <AuthorV3 isBg="" />
+      {/* <ChapterCopy isBg="yes" /> */}
       {/* <Pricing isBg="yes" /> */}
       {/* <Gallery isBg="" /> */}
       <Cta isBg="yes" />
@@ -41,7 +44,7 @@ const Version01 = ({header, footer}) => {
       {/* <Testimonial isBg="yes" /> */}
       {/* <Ctav4 isBg="" /> */}
       {/* <Contact isBg="" /> */}
-      <Footer isBg="yes" menu={menu} />
+      <Footer isBg="" menu={menu} />
     </>
   );
 };

@@ -15,18 +15,13 @@
         "isDropdown": false
       },
       {
-        "link": "/author",
-        "title": "Author",
-        "isDropdown": false
-      },
-      {
-        "link": "chapters",
+        "link": "characters",
         "title": "Characters",
         "isDropdown": false
       },
       {
-        "link": "quiz",
-        "title": "Quiz",
+        "link": "/author",
+        "title": "Author",
         "isDropdown": false
       },
       {
@@ -47,18 +42,13 @@
         "isDropdown": false
       },
       {
-        "link": "/author",
-        "title": "Author",
-        "isDropdown": false
-      },
-      {
-        "link": "chapters",
+        "link": "characters",
         "title": "Characters",
         "isDropdown": false
       },
       {
-        "link": "quiz",
-        "title": "Quiz",
+        "link": "/author",
+        "title": "Author",
         "isDropdown": false
       },
       {
