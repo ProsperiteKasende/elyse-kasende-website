@@ -41,7 +41,7 @@ const Ctav4 = ({isBg}) => {
             </p>
 
             <a
-              href="#preview"
+              href="/characters"
               className="smooth button button__primary"
               data-aos="fade-up"
               data-aos-duration="1000"

@@ -1,7 +1,7 @@
 {
   "footer": {
-    "copyright": "2023 All right reserved. Made with",
-    "name": "ThemeAtelier",
+    "copyright": "2025 All rights reserved | ",
+    "name": "Elyse Kasende",
     "icon": "assets/icons/heart.svg",
     "menu": [
       {
@@ -15,7 +15,7 @@
         "isDropdown": false
       },
       {
-        "link": "characters",
+        "link": "/characters",
         "title": "Characters",
         "isDropdown": false
       },
@@ -42,7 +42,7 @@
         "isDropdown": false
       },
       {
-        "link": "characters",
+        "link": "/characters",
         "title": "Characters",
         "isDropdown": false
       },

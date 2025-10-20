@@ -147,17 +147,17 @@ const Footer = ({menu, isBg}) => {
               <div className="col-12">
                 <p className="m-0 text-center">
                   &copy; {footer.copyright}
-                  <img
+                  {/* <img
                     className="img-fluid"
                     src={footer.icon}
                     alt="footer icon"
                     width="20"
                     height="20"
-                  />
-                  by{" "}
-                  <a href="https://themeforest.net/user/themeatelier">
-                    {footer.name}
-                  </a>
+                  /> */}
+                  {/* by{" "} */}
+                  {/* <a href="https://themeforest.net/user/themeatelier"> */}
+                  {footer.name}
+                  {/* </a> */}
                 </p>
               </div>
             </div>
