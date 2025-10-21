@@ -1,15 +1,14 @@
-
 import GLightbox from "glightbox";
-import React, { useEffect } from "react";
-import { Autoplay, Pagination } from "swiper";
+import React, {useEffect} from "react";
+import {Autoplay, Pagination} from "swiper";
 import "swiper/css";
 import "swiper/css/autoplay";
 import "swiper/css/pagination";
-import { Swiper, SwiperSlide } from "swiper/react";
+import {Swiper, SwiperSlide} from "swiper/react";
 import data from "../data/chapterPreview.json";
 
-const ChapterPreview = ({ isBg }) => {
-  const { chapterPreview } = data;
+const ChapterPreview = ({isBg}) => {
+  const {chapterPreview} = data;
   useEffect(() => {
     GLightbox({
       selector: ".glightbox2",
@@ -26,6 +25,7 @@ const ChapterPreview = ({ isBg }) => {
       }`}
     >
       <div className="container">
+        {/* title */}
         <div className="row">
           <div className="col-xl-6 offset-xl-3 col-lg-10 offset-lg-1">
             <div className="section-title-center text-center">
@@ -36,11 +36,12 @@ const ChapterPreview = ({ isBg }) => {
           </div>
         </div>
 
+        {/* slider */}
         <div className="row testi-row">
           <div className="col-12">
             <Swiper
               modules={[Pagination, Autoplay]}
-              pagination={{ clickable: true }}
+              pagination={{clickable: true}}
               autoplay
               breakpoints={{
                 768: {
@@ -81,6 +82,14 @@ const ChapterPreview = ({ isBg }) => {
             </Swiper>
           </div>
         </div>
+
+        {/* button */}
+        {/* <a
+          href="/all-blog"
+          className="smooth button button__primary me-3 mt-4 mx-auto block"
+        >
+          <span>More Books</span>
+        </a> */}
       </div>
     </section>
     // <!-- ========== Chapter preview section end ========== -->
