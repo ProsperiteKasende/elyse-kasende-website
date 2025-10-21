@@ -58,9 +58,9 @@ const ChapterPreview = ({isBg}) => {
                 <SwiperSlide key={i}>
                   <div className="swiper-slide p-5px-lr translateEffect2">
                     <a
-                      href={data.image}
-                      className="glightbox2"
-                      data-glightbox={`description: .custom-desc${i}; descPosition: right;`}
+                      href="/single-blog"
+                      className=""
+                      // data-glightbox={`description: .custom-desc${i}; descPosition: right;`}
                     >
                       <img
                         className="chapter-img img-fluid"
@@ -68,16 +68,39 @@ const ChapterPreview = ({isBg}) => {
                         alt={data.title}
                       />
                     </a>
-                    <div className={`glightbox-desc custom-desc${i}`}>
+                    {/* <div className={`glightbox-desc custom-desc${i}`}>
                       <h3 className="mb-4 text-center">{data.title}</h3>
                       <p className="first-letter">{data.text1}</p>
                       <p>{data.text2}</p>
                       <p>{data.text3}</p>
                       <p>{data.text4}</p>
                       <p>{data.text5}</p>
-                    </div>
+                    </div> */}
                   </div>
                 </SwiperSlide>
+                // <SwiperSlide key={i}>
+                //   <div className="swiper-slide p-5px-lr translateEffect2">
+                //     <a
+                //       href={data.image}
+                //       className="glightbox2"
+                //       data-glightbox={`description: .custom-desc${i}; descPosition: right;`}
+                //     >
+                //       <img
+                //         className="chapter-img img-fluid"
+                //         src={data.image}
+                //         alt={data.title}
+                //       />
+                //     </a>
+                //     <div className={`glightbox-desc custom-desc${i}`}>
+                //       <h3 className="mb-4 text-center">{data.title}</h3>
+                //       <p className="first-letter">{data.text1}</p>
+                //       <p>{data.text2}</p>
+                //       <p>{data.text3}</p>
+                //       <p>{data.text4}</p>
+                //       <p>{data.text5}</p>
+                //     </div>
+                //   </div>
+                // </SwiperSlide>
               ))}
             </Swiper>
           </div>
