@@ -1,11 +1,11 @@
 {
   "herov1": {
-    "subtitle": "LET'S MAKE THE BEST INVESTMENT",
-    "title": "There Is No Friend As Loyal As A Book",
-    "description": "Lorem ipsum dolor sit, amet consectetur adipisicing elit. Ad harum quibusdam, assumenda quia explicabo.",
+    "subtitle": "Writing stories that shine His light",
+    "title": "Faith, friendship, and finding your way",
+    "description": "Stories about friendship, faith, and figuring life out—sweet, honest novels for girls who love characters that feel like friends and lessons that last long after the last page.",
     "image": "assets/images/hero.png",
-    "tagTitle": "NY",
-    "tagText": "best seller"
+    "tagTitle": "Latest",
+    "tagText": "novel!"
   },
   "herov2": {
     "title": "Read More And Make Success The Result Of Perfection.",
@@ -38,7 +38,7 @@
     "writerImage": "assets/images/writer-2.png",
     "btn": "Subscribe"
   },
-  
+
   "herov6": {
     "title": "John Smith.",
     "subtitle": "FINANCE MANAGEMENT BOOK WRITER",
