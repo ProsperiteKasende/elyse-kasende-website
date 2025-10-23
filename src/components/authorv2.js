@@ -1,11 +1,11 @@
 import GLightbox from "glightbox";
-import React, { useEffect } from "react";
-import { FiPlay } from "react-icons/fi";
+import React, {useEffect} from "react";
+import {FiPlay} from "react-icons/fi";
 import data from "../data/about.json";
-import { socialLink } from "../global";
+import {socialLink} from "../global";
 
-const AuthorV2 = ({ isBg }) => {
-  const { aboutv2 } = data;
+const AuthorV2 = ({isBg}) => {
+  const {aboutv2} = data;
   useEffect(() => {
     GLightbox({
       selector: ".glightbox3",
@@ -18,7 +18,7 @@ const AuthorV2 = ({ isBg }) => {
       className={`section-padding authorv2 ${isBg === "yes" ? "bg-one" : ""}`}
     >
       <div className="container">
-        <div className="row">
+        {/* <div className="row">
           <div className="col-xl-6 offset-xl-3 col-lg-10 offset-lg-1">
             <div className="section-title-center text-center">
               <span>{aboutv2.subtitle}</span>
@@ -26,7 +26,7 @@ const AuthorV2 = ({ isBg }) => {
               <div className="section-divider divider-traingle"></div>
             </div>
           </div>
-        </div>
+        </div> */}
         <div className="row gx-5">
           {/* <!-- author image area start --> */}
           <div
@@ -36,12 +36,8 @@ const AuthorV2 = ({ isBg }) => {
             data-aos-delay="200"
           >
             <div className="authorv2__image">
-              <img
-                className="img-fluid"
-                src={aboutv2.image}
-                alt="Author"
-              />
-              {aboutv2.videoURL === "" ? (
+              <img className="img-fluid" src={aboutv2.image} alt="Author" />
+              {/* {aboutv2.videoURL === "" ? (
                 ""
               ) : (
                 <>
@@ -56,7 +52,7 @@ const AuthorV2 = ({ isBg }) => {
                     </div>
                   </div>
                 </>
-              )}
+              )} */}
             </div>
           </div>
           {/* <!-- author image area end --> */}
