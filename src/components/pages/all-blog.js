@@ -10,7 +10,7 @@ const AllBlog = ({headerv3, footer}) => {
   return (
     <>
       <Header header={headerv3} />
-      <Breadcrumbs isBg="yes" title="All blog" />
+      <Breadcrumbs isBg="yes" title="Books" />
       <AllBlogs isBg="" />
       <Footer isBg="yes" menu={menuv2} />
     </>

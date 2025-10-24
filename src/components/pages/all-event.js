@@ -11,7 +11,7 @@ const AllEvent = ({headerv3, footer}) => {
   return (
     <>
       <Header header={headerv3} />
-      <Breadcrumbs isBg="yes" title="All Event" />
+      <Breadcrumbs isBg="yes" title="Upcoming Events" />
       <AllEvents isBg="" />
       <Footer isBg="yes" menu={menuv2} />
     </>

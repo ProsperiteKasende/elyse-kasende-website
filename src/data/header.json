@@ -22,7 +22,7 @@
         "isDropdown": false
       },
       {
-        "link": "/all-event",
+        "link": "/events",
         "title": "Events",
         "isDropdown": false
       }
@@ -134,7 +134,7 @@
         "isDropdown": false
       },
       {
-        "link": "/all-blog",
+        "link": "/books",
         "title": "Books",
         "isDropdown": false
       },
@@ -149,7 +149,7 @@
         "isDropdown": false
       },
       {
-        "link": "/all-event",
+        "link": "/events",
         "title": "Events",
         "isDropdown": false
       }

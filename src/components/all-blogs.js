@@ -1,15 +1,15 @@
 import React from "react";
-import { RiTimeFill } from "react-icons/ri";
-import { FaComment } from "react-icons/fa";
+import {RiTimeFill} from "react-icons/ri";
+import {FaComment} from "react-icons/fa";
 import data from "../data/blog.json";
-import { Link } from "react-router-dom";
-import { MdKeyboardArrowLeft, MdKeyboardArrowRight } from "react-icons/md";
+import {Link} from "react-router-dom";
+import {MdKeyboardArrowLeft, MdKeyboardArrowRight} from "react-icons/md";
 
-const AllBlogs = ({ isBg }) => {
-  const { blog } = data;
+const AllBlogs = ({isBg}) => {
+  const {blog} = data;
   return (
     <section
-      id="blog"
+      id="books"
       className={`section-padding blog ${isBg === "yes" ? "bg-one" : ""}`}
     >
       <div className="container">
@@ -55,27 +55,21 @@ const AllBlogs = ({ isBg }) => {
             <ul className="pagination">
               <li className="page-item">
                 <Link to="/#" aria-label="Previous">
-                <MdKeyboardArrowLeft />
+                  <MdKeyboardArrowLeft />
                 </Link>
               </li>
               <li className="page-item">
-                <Link to="/#">
-                  1
-                </Link>
+                <Link to="/#">1</Link>
               </li>
               <li className="page-item">
-                <Link to="/#">
-                  2
-                </Link>
+                <Link to="/#">2</Link>
               </li>
               <li className="page-item">
-                <Link to="/#">
-                  3
-                </Link>
+                <Link to="/#">3</Link>
               </li>
               <li className="page-item">
                 <Link to="/#" aria-label="Next">
-                <MdKeyboardArrowRight />
+                  <MdKeyboardArrowRight />
                 </Link>
               </li>
             </ul>

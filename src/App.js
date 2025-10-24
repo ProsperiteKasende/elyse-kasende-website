@@ -83,7 +83,7 @@ function App() {
             element={<Characters headerv3={headerv3} footer={footer} />}
           />
           <Route
-            path="all-blog"
+            path="books"
             element={<AllBlog headerv3={headerv3} footer={footer} />}
           />
           <Route
@@ -91,7 +91,7 @@ function App() {
             element={<SingleEvent headerv3={headerv3} footer={footer} />}
           />
           <Route
-            path="all-event"
+            path="events"
             element={<AllEvent headerv3={headerv3} footer={footer} />}
           />
           <Route

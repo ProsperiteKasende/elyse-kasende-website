@@ -11,7 +11,7 @@ const SingleBlog = ({headerv3, footer}) => {
   return (
     <>
       <Header header={headerv3} />
-      <Breadcrumbs isBg="yes" title="Single Blog" />
+      <Breadcrumbs isBg="yes" title="Book Title" />
       <SingleBlogs isBg="" />
       <Footer isBg="yes" menu={menuv2} />
     </>
