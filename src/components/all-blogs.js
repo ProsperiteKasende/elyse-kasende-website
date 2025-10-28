@@ -28,7 +28,7 @@ const AllBlogs = ({isBg}) => {
                     <img className="img-fluid" src={data.image} alt="Blog 01" />
                   </Link>
                 </div>
-                <div className="blog__single-post__body">
+                {/* <div className="blog__single-post__body">
                   <div className="blog__single-post__content">
                     <h2 className="fs-4">
                       <Link to="/single-blog">{data.title}</Link>
@@ -45,7 +45,7 @@ const AllBlogs = ({isBg}) => {
                       <a href="#">Comment(05)</a>
                     </div>
                   </div>
-                </div>
+                </div> */}
               </article>
             </div>
           ))}
