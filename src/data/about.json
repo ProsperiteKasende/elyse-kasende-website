@@ -59,7 +59,7 @@
   "aboutv4": {
     "title": "Some core information's about me",
     "subtitle": "ABOUT ME",
-    "image": "assets/images/achive3.jpg",
+    "image": "/assets/images/chapter-preview/1.jpg",
     "videoURL": "https://www.youtube.com/watch?v=ksImBkJNQt8",
     "description": "Based on wikipedia, Lorem ipsum dolor sit amet consectetur adipisicing elit. Optio aspernatur quam in nostrum aliquam eligendi vel, modi cupiditate numquam officiis dicta minima placeat nulla impedit voluptatum adipisci beatae. Rerum, impedit.",
     "userinfo": [

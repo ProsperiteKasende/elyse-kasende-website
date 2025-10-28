@@ -1,11 +1,13 @@
 import GLightbox from "glightbox";
-import React, { useEffect } from "react";
-import { FiPlay } from "react-icons/fi";
+import React, {useEffect} from "react";
+import {FiPlay} from "react-icons/fi";
 import data from "../data/about.json";
-import { socialLink } from "../global";
+import {socialLink} from "../global";
+import {Link} from "react-router-dom";
+import {Swiper, SwiperSlide} from "swiper/react";
 
-const Authorv4 = ({ isBg }) => {
-  const { aboutv4 } = data;
+const Authorv4 = ({isBg}) => {
+  const {aboutv4} = data;
   useEffect(() => {
     GLightbox({
       selector: ".glightbox3",
@@ -19,7 +21,7 @@ const Authorv4 = ({ isBg }) => {
       className={`section-padding authorv2 ${isBg === "yes" ? "bg-one" : ""}`}
     >
       <div className="container">
-        <div className="row">
+        {/* <div className="row">
           <div className="col-xl-6 offset-xl-3 col-lg-10 offset-lg-1">
             <div className="section-title-center text-center">
               <span>{aboutv4.subtitle}</span>
@@ -27,7 +29,7 @@ const Authorv4 = ({ isBg }) => {
               <div className="section-divider divider-traingle"></div>
             </div>
           </div>
-        </div>
+        </div> */}
         <div className="row gx-5">
           {/* <!-- author image area start --> */}
           <div
@@ -36,13 +38,10 @@ const Authorv4 = ({ isBg }) => {
             data-aos-duration="1000"
             data-aos-delay="200"
           >
-            <div className="authorv2__image">
-              <img
-                className="img-fluid"
-                src={aboutv4.image}
-                alt="Author"
-              />
-              {aboutv4.videoURL === "" ? (
+            {/* <div className="authorv2__image"> */}
+            <div className="blog__single-post__image">
+              <img className="img-fluid" src={aboutv4.image} alt="Author" />
+              {/* {aboutv4.videoURL === "" ? (
                 ""
               ) : (
                 <>
@@ -57,7 +56,7 @@ const Authorv4 = ({ isBg }) => {
                     </div>
                   </div>
                 </>
-              )}
+              )} */}
             </div>
           </div>
           {/* <!-- author image area end --> */}
@@ -80,83 +79,6 @@ const Authorv4 = ({ isBg }) => {
                   ))}
                 </div>
               </div>
-              <ul className="social-icon mt-3">
-                {socialLink.facebook === "" ? (
-                  ""
-                ) : (
-                  <li>
-                    <a href={socialLink.facebook}>
-                      <img
-                        className="img-fluid"
-                        src="assets/icons/facebook.svg"
-                        alt="icon"
-                        width="25"
-                        height="25"
-                      />
-                    </a>
-                  </li>
-                )}
-                {socialLink.twitter === "" ? (
-                  ""
-                ) : (
-                  <li>
-                    <a href={socialLink.twitter}>
-                      <img
-                        className="img-fluid"
-                        src="assets/icons/twitter.svg"
-                        alt="icon"
-                        width="25"
-                        height="25"
-                      />
-                    </a>
-                  </li>
-                )}
-                {socialLink.linkedin === "" ? (
-                  ""
-                ) : (
-                  <li>
-                    <a href={socialLink.linkedin}>
-                      <img
-                        className="img-fluid"
-                        src="assets/icons/linkedin.svg"
-                        alt="icon"
-                        width="25"
-                        height="25"
-                      />
-                    </a>
-                  </li>
-                )}
-                {socialLink.youtube === "" ? (
-                  ""
-                ) : (
-                  <li>
-                    <a href={socialLink.youtube}>
-                      <img
-                        className="img-fluid"
-                        src="assets/icons/youtube-play.svg"
-                        alt="icon"
-                        width="25"
-                        height="25"
-                      />
-                    </a>
-                  </li>
-                )}
-                {socialLink.whatsapp === "" ? (
-                  ""
-                ) : (
-                  <li>
-                    <a href={socialLink.whatsapp}>
-                      <img
-                        className="img-fluid"
-                        src="assets/icons/whatsapp.svg"
-                        alt="icon"
-                        width="25"
-                        height="25"
-                      />
-                    </a>
-                  </li>
-                )}
-              </ul>
             </div>
           </div>
           {/* <!-- author content area end --> */}
