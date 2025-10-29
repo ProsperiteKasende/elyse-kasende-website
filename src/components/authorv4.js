@@ -67,8 +67,21 @@ const Authorv4 = ({isBg}) => {
             data-aos-duration="1000"
             data-aos-delay="200"
           >
+            <h1 className="display-4 mb-4 pt-5 text-capitalize">
+              {aboutv4.title}
+            </h1>
             <p>{aboutv4.description}</p>
-            <div className="authorv2__content">
+            <p>{aboutv4.description}</p>
+            <p>{aboutv4.description}</p>
+
+            <a
+              href="/all-blog"
+              className="smooth button button__primary me-3 mt-4 mx-auto block"
+            >
+              <span>Buy Now</span>
+            </a>
+
+            {/* <div className="authorv2__content">
               <div className="authorv2__list">
                 <div className="row">
                   {aboutv4.userinfo?.map((data, i) => (
@@ -79,7 +92,7 @@ const Authorv4 = ({isBg}) => {
                   ))}
                 </div>
               </div>
-            </div>
+            </div> */}
           </div>
           {/* <!-- author content area end --> */}
         </div>
