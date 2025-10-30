@@ -1,6 +1,7 @@
 import GLightbox from "glightbox";
 import React, {useEffect} from "react";
 import {FiPlay} from "react-icons/fi";
+import {FiBookOpen} from "react-icons/fi";
 import data from "../data/about.json";
 import {socialLink} from "../global";
 import {Link} from "react-router-dom";
@@ -9,8 +10,16 @@ import {Swiper, SwiperSlide} from "swiper/react";
 const Authorv4 = ({isBg}) => {
   const {aboutv4} = data;
   useEffect(() => {
+    // GLightbox({
+    //   selector: ".glightbox3",
+    // });
     GLightbox({
-      selector: ".glightbox3",
+      selector: ".glightbox-book",
+      touchNavigation: true,
+      loop: false,
+      width: "90vw",
+      height: "auto",
+      slideEffect: "zoom",
     });
   }, []);
 
@@ -40,7 +49,19 @@ const Authorv4 = ({isBg}) => {
           >
             {/* <div className="authorv2__image"> */}
             <div className="blog__single-post__image">
-              <img className="img-fluid" src={aboutv4.image} alt="Author" />
+              {/* <img className="img-fluid" src={aboutv4.image} alt="Author" /> */}
+              <a
+                className="img-fluid glightbox-book"
+                href={aboutv4.image}
+                data-glightbox="description: .book-preview; descPosition: right;"
+              >
+                <img
+                  className="img-fluid rounded shadow"
+                  src={aboutv4.image}
+                  alt={aboutv4.title}
+                  style={{cursor: "pointer"}}
+                />
+              </a>
               {/* {aboutv4.videoURL === "" ? (
                 ""
               ) : (
@@ -95,6 +116,33 @@ const Authorv4 = ({isBg}) => {
             </div> */}
           </div>
           {/* <!-- author content area end --> */}
+        </div>
+
+        {/* Hidden GLightbox content */}
+        <div className="glightbox-desc book-preview" style={{display: "none"}}>
+          <div className="row">
+            {/* <div className="col-md-5 text-center mb-4 mb-md-0">
+              <img
+                src={aboutv4.image}
+                alt={aboutv4.title}
+                className="img-fluid rounded shadow"
+              />
+            </div> */}
+            {/* <div className="col-md-7"> */}
+            <div className="">
+              <h3 className="mb-3">{aboutv4.subtitle || "Chapter 1"}</h3>
+              <p className="first-letter">{aboutv4.subtitle}</p>
+              <p>{aboutv4.description}</p>
+              <p>{aboutv4.description}</p>
+              <p>{aboutv4.description}</p>
+              <p>{aboutv4.description}</p>
+              <p>{aboutv4.description}</p>
+              <p>{aboutv4.description}</p>
+              <p>{aboutv4.description}</p>
+              <p>{aboutv4.description}</p>
+              <p>{aboutv4.description}</p>
+            </div>
+          </div>
         </div>
       </div>
     </section>

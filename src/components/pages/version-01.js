@@ -38,9 +38,9 @@ const Version01 = ({header, footer}) => {
       {/* <Gallery isBg="" /> */}
       <Cta isBg="yes" />
       {/* <Achievement isBg="yes" /> */}
-      {/* <FunFacts isBg=""/> */}
+      {/* <FunFacts isBg="" /> */}
       {/* <Booksv2 isBg="yes" /> */}
-      {/* <Ctav5 isBg=""/> */}
+      {/* <Ctav5 isBg="" /> */}
       {/* <Testimonial isBg="yes" /> */}
       {/* <Ctav4 isBg="" /> */}
       {/* <Contact isBg="" /> */}
