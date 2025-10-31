@@ -10,16 +10,10 @@ import {Swiper, SwiperSlide} from "swiper/react";
 const Authorv4 = ({isBg}) => {
   const {aboutv4} = data;
   useEffect(() => {
-    // GLightbox({
-    //   selector: ".glightbox3",
-    // });
     GLightbox({
       selector: ".glightbox-book",
-      // touchNavigation: true,
-      // loop: false,
-      // width: "90vw",
-      // height: "auto",
       slideEffect: "zoom",
+      arrows: false,
     });
   }, []);
 
@@ -38,9 +32,7 @@ const Authorv4 = ({isBg}) => {
             data-aos-duration="1000"
             data-aos-delay="200"
           >
-            {/* <div className="authorv2__image"> */}
             <div className="blog__single-post__image">
-              {/* <img className="img-fluid" src={aboutv4.image} alt="Author" /> */}
               <a
                 className="img-fluid glightbox-book"
                 href={aboutv4.image}
@@ -75,6 +67,13 @@ const Authorv4 = ({isBg}) => {
               className="smooth button button__primary me-3 mt-4 mx-auto block"
             >
               <span>Buy Now</span>
+            </a>
+            <a
+              className="smooth button button__primary me-3 mt-4 mx-auto block glightbox-book"
+              href={aboutv4.image}
+              data-glightbox="description: .book-preview; descPosition: right;"
+            >
+              <span>Read the First Chapter</span>
             </a>
           </div>
           {/* <!-- author content area end --> */}

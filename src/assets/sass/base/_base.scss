@@ -399,3 +399,8 @@ body {
     transform: translateY(-5px);
   }
 }
+
+.gprev,
+.gnext {
+  display: none !important;
+}
