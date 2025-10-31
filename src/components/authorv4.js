@@ -15,10 +15,10 @@ const Authorv4 = ({isBg}) => {
     // });
     GLightbox({
       selector: ".glightbox-book",
-      touchNavigation: true,
-      loop: false,
-      width: "90vw",
-      height: "auto",
+      // touchNavigation: true,
+      // loop: false,
+      // width: "90vw",
+      // height: "auto",
       slideEffect: "zoom",
     });
   }, []);
@@ -30,15 +30,6 @@ const Authorv4 = ({isBg}) => {
       className={`section-padding authorv2 ${isBg === "yes" ? "bg-one" : ""}`}
     >
       <div className="container">
-        {/* <div className="row">
-          <div className="col-xl-6 offset-xl-3 col-lg-10 offset-lg-1">
-            <div className="section-title-center text-center">
-              <span>{aboutv4.subtitle}</span>
-              <h2 className="display-6">{aboutv4.title}</h2>
-              <div className="section-divider divider-traingle"></div>
-            </div>
-          </div>
-        </div> */}
         <div className="row gx-5">
           {/* <!-- author image area start --> */}
           <div
@@ -62,22 +53,6 @@ const Authorv4 = ({isBg}) => {
                   style={{cursor: "pointer"}}
                 />
               </a>
-              {/* {aboutv4.videoURL === "" ? (
-                ""
-              ) : (
-                <>
-                  <a href={aboutv4.videoURL} className="glightbox3 video-btn">
-                    <FiPlay />
-                  </a>
-                  <div className="promo-video">
-                    <div className="waves-block">
-                      <div className="waves wave-1"></div>
-                      <div className="waves wave-2"></div>
-                      <div className="waves wave-3"></div>
-                    </div>
-                  </div>
-                </>
-              )} */}
             </div>
           </div>
           {/* <!-- author image area end --> */}
@@ -101,19 +76,6 @@ const Authorv4 = ({isBg}) => {
             >
               <span>Buy Now</span>
             </a>
-
-            {/* <div className="authorv2__content">
-              <div className="authorv2__list">
-                <div className="row">
-                  {aboutv4.userinfo?.map((data, i) => (
-                    <div key={i} className="col-6 mb-3">
-                      <h4>{data.title}</h4>
-                      <p className="mb-0">{data.subtitle}</p>
-                    </div>
-                  ))}
-                </div>
-              </div>
-            </div> */}
           </div>
           {/* <!-- author content area end --> */}
         </div>
@@ -121,17 +83,9 @@ const Authorv4 = ({isBg}) => {
         {/* Hidden GLightbox content */}
         <div className="glightbox-desc book-preview" style={{display: "none"}}>
           <div className="row">
-            {/* <div className="col-md-5 text-center mb-4 mb-md-0">
-              <img
-                src={aboutv4.image}
-                alt={aboutv4.title}
-                className="img-fluid rounded shadow"
-              />
-            </div> */}
-            {/* <div className="col-md-7"> */}
             <div className="">
               <h3 className="mb-3">{aboutv4.subtitle || "Chapter 1"}</h3>
-              <p className="first-letter">{aboutv4.subtitle}</p>
+              <p className="first-letter">S</p>
               <p>{aboutv4.description}</p>
               <p>{aboutv4.description}</p>
               <p>{aboutv4.description}</p>
