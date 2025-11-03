@@ -83,8 +83,16 @@ const Authorv4 = ({isBg}) => {
         <div className="glightbox-desc book-preview" style={{display: "none"}}>
           <div className="row">
             <div className="">
-              <h3 className="mb-3">{aboutv4.subtitle || "Chapter 1"}</h3>
-              <p className="first-letter">S</p>
+              <div className="row mt-5">
+                <div className="col-xl-6 offset-xl-3 col-lg-10 offset-lg-1">
+                  <div className="section-title-center text-center">
+                    <span>Chapter 1</span>
+                    <h3 className="display-6 my-2">Chapter Title</h3>
+                    <p className="text-muted mb-5 fs-5">Other Chapter Title</p>
+                  </div>
+                </div>
+              </div>
+              <p className="first-letter mb-0">S</p>
               <p>{aboutv4.description}</p>
               <p>{aboutv4.description}</p>
               <p>{aboutv4.description}</p>
