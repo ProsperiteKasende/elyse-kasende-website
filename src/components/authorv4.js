@@ -92,7 +92,9 @@ const Authorv4 = ({isBg}) => {
                   </div>
                 </div>
               </div>
-              <p className="first-letter">S</p>
+              <div>
+                <p className="first-letter">S</p>
+              </div>
               <p>{aboutv4.description}</p>
               <p>{aboutv4.description}</p>
               <p>{aboutv4.description}</p>
