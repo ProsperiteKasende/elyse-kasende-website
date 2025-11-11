@@ -27,7 +27,7 @@ const Authorv4 = ({isBg}) => {
         <div className="row gx-5">
           {/* <!-- author image area start --> */}
           <div
-            className="col-lg-6 mb-4 mb-lg-0"
+            className="col-lg-6 mb-4 mb-lg-0 d-flex justify-content-center"
             data-aos="fade-right"
             data-aos-duration="1000"
             data-aos-delay="200"
