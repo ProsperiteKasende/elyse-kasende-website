@@ -4,6 +4,7 @@ import Header from "../global/header";
 import Footer from "../global/footer";
 import Breadcrumbs from "../breadcrumbs";
 import AllEvents from "../all-events";
+import AllBlogs from "../all-blogs";
 
 const AllEvent = ({headerv3, footer}) => {
   const {menuv2} = footer;
@@ -12,7 +13,8 @@ const AllEvent = ({headerv3, footer}) => {
     <>
       <Header header={headerv3} />
       <Breadcrumbs isBg="yes" title="Meet the Characters" />
-      <AllEvents isBg="" />
+      {/* <AllEvents isBg="" /> */}
+      <AllBlogs isBg="" />
       <Footer isBg="yes" menu={menuv2} />
     </>
   );
