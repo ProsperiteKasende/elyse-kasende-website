@@ -14,6 +14,15 @@ const AllBlogs = ({isBg}) => {
     >
       <div className="container">
         <div className="row">
+          <div className="col-xl-6 offset-xl-3 col-lg-10 offset-lg-1">
+            <div className="section-title-center text-center">
+              <span>Meet them all</span>
+              <h2 className="display-6">select a book</h2>
+              <div className="section-divider divider-traingle"></div>
+            </div>
+          </div>
+        </div>
+        <div className="row">
           {blog.blogList.slice(0, 6).map((data, i) => (
             <div
               key={i}
