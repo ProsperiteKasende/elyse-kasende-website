@@ -1,0 +1,33 @@
+{
+  "blog": {
+    "title": "to meet the characters",
+    "subtitle": "Choose a book",
+    "allBlog": "All blog",
+    "blogList": [
+      {
+        "image": "/assets/images/chapter-preview/1.jpg",
+        "link": "/single-book-characters"
+      },
+      {
+        "image": "/assets/images/chapter-preview/1.jpg",
+        "link": "/single-book-characters"
+      },
+      {
+        "image": "/assets/images/chapter-preview/1.jpg",
+        "link": "/single-book-characters"
+      },
+      {
+        "image": "/assets/images/chapter-preview/1.jpg",
+        "link": "/single-book-characters"
+      },
+      {
+        "image": "/assets/images/chapter-preview/1.jpg",
+        "link": "/single-book-characters"
+      },
+      {
+        "image": "/assets/images/chapter-preview/1.jpg",
+        "link": "/single-book-characters"
+      }
+    ]
+  }
+}

@@ -20,6 +20,7 @@ import SingleBlog from "./components/pages/single-blog";
 import SingleEvent from "./components/pages/single-event";
 import footerData from "./data/footer.json";
 import headerData from "./data/header.json";
+import SingleBookCharacters from "./components/pages/single-book-characters";
 
 function ScrollToTop() {
   const {pathname} = useLocation();
@@ -81,6 +82,12 @@ function App() {
           <Route
             path="characters"
             element={<Characters headerv3={headerv3} footer={footer} />}
+          />
+          <Route
+            path="single-book-characters"
+            element={
+              <SingleBookCharacters headerv3={headerv3} footer={footer} />
+            }
           />
           <Route
             path="books"
