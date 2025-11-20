@@ -5,6 +5,7 @@ import Breadcrumbs from "../breadcrumbs";
 import AllBlogs from "../all-blogs";
 import AuthorV2 from "../authorv2";
 import Gallery from "../gallery";
+import Bookcharacters from "../bookcharacters";
 
 const SingleBookCharacters = ({headerv3, footer}) => {
   const {menuv2} = footer;
@@ -15,7 +16,8 @@ const SingleBookCharacters = ({headerv3, footer}) => {
       <Breadcrumbs isBg="yes" title="Book's Characters" />
       {/* <AllBlogs isBg="" /> */}
       {/* <AuthorV2 isBg="" /> */}
-      <Gallery />
+      {/* <Gallery /> */}
+      <Bookcharacters />
       <Footer isBg="yes" menu={menuv2} />
     </>
   );
