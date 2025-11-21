@@ -13,7 +13,7 @@ const SingleBookCharacters = ({headerv3, footer}) => {
   return (
     <>
       <Header header={headerv3} />
-      <Breadcrumbs isBg="yes" title="Book's Characters" />
+      <Breadcrumbs isBg="yes" title="Book Title" />
       {/* <AllBlogs isBg="" /> */}
       {/* <AuthorV2 isBg="" /> */}
       {/* <Gallery /> */}

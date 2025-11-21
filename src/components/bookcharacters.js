@@ -1,14 +1,13 @@
-import React, { useEffect, useState } from "react";
-import Isotope from 'isotope-layout';
-import { TbArrowUpRight } from "react-icons/tb";
+import React, {useEffect, useState} from "react";
+import Isotope from "isotope-layout";
+import {TbArrowUpRight} from "react-icons/tb";
 import data from "../data/gallery.json";
-import { Button, Modal } from "react-bootstrap";
-import { FiCheck } from "react-icons/fi";
-import { IoCloseSharp } from "react-icons/io5";
+import {Button, Modal} from "react-bootstrap";
+import {FiCheck} from "react-icons/fi";
+import {IoCloseSharp} from "react-icons/io5";
 
-
-const Gallery = ({ isBg }) => {
-  const { gallery } = data;
+const Gallery = ({isBg}) => {
+  const {gallery} = data;
 
   const [show, setShow] = useState(false);
   const [selectedItem, setSelectedItem] = useState(null);
@@ -39,7 +38,7 @@ const Gallery = ({ isBg }) => {
       menuItems.forEach((menuItem) => {
         menuItem.addEventListener("click", (event) => {
           const filterValue = menuItem.getAttribute("data-filter");
-          grid.arrange({ filter: filterValue });
+          grid.arrange({filter: filterValue});
 
           // Update active class on the menu items
           menuItems.forEach((item) => item.classList.remove("active"));
@@ -60,7 +59,10 @@ const Gallery = ({ isBg }) => {
   }, []);
 
   return (
-    <section id="gallery" className={`section-padding gallery ${isBg === "yes" ? "bg-one" : ""}`}>
+    <section
+      id="gallery"
+      className={`section-padding gallery ${isBg === "yes" ? "bg-one" : ""}`}
+    >
       <div className="container">
         <div className="row">
           <div className="col-xl-6 offset-xl-3 col-lg-10 offset-lg-1">
@@ -69,7 +71,9 @@ const Gallery = ({ isBg }) => {
                 data-aos="fade-up"
                 data-aos-duration="1000"
                 data-aos-delay="150"
-              >{gallery.title}</span>
+              >
+                {gallery.title}
+              </span>
               <h2
                 className="display-6"
                 data-aos="fade-up"
@@ -87,7 +91,7 @@ const Gallery = ({ isBg }) => {
             </div>
           </div>
         </div>
-        <div className="gallery__menu">
+        {/* <div className="gallery__menu">
           <ul className="gallery__menu">
             {gallery.galleryMenu?.map((data, i) => (
               <li
@@ -100,10 +104,13 @@ const Gallery = ({ isBg }) => {
             ))}
           </ul>
 
-        </div>
+        </div> */}
         <div className="gallery__area row gallery-active">
           {gallery.galleryItem?.map((data, i) => (
-            <div key={i} className={`grid-item col-xl-4 col-lg-4 col-md-6 ${data.id}`}>
+            <div
+              key={i}
+              className={`grid-item col-xl-4 col-lg-4 col-md-6 ${data.id}`}
+            >
               <div className="gallery__item m-15px-b m-15px-t">
                 <img
                   src={data.image}
@@ -145,9 +152,7 @@ const Gallery = ({ isBg }) => {
 
                 <div className="gallery__inpormation__wrapper">
                   <div className="gallery__thumb">
-                    <img
-                      src={selectedItem.image} alt={selectedItem.title}
-                    />
+                    <img src={selectedItem.image} alt={selectedItem.title} />
                   </div>
                   {selectedItem.clientMeta && (
                     <div className="gallery__client__meta row">
@@ -163,24 +168,19 @@ const Gallery = ({ isBg }) => {
                     </div>
                   )}
                   <div className="gallery__details">
-                    {selectedItem.title && (
-                      <h3>{selectedItem.title}</h3>
-                    )}
-                    {selectedItem.content && (
-                      <p>
-                        {selectedItem.content}
-                      </p>
-                    )}
+                    {selectedItem.title && <h3>{selectedItem.title}</h3>}
+                    {selectedItem.content && <p>{selectedItem.content}</p>}
                     {selectedItem.detailList && (
                       <ul>
-                        {selectedItem.detailList?.map((data, i) => (
-                          data.title && (
-                            <li key={i}>
-                              <FiCheck />
-                              <p>{data.title}</p>
-                            </li>
-                          )
-                        ))}
+                        {selectedItem.detailList?.map(
+                          (data, i) =>
+                            data.title && (
+                              <li key={i}>
+                                <FiCheck />
+                                <p>{data.title}</p>
+                              </li>
+                            )
+                        )}
                       </ul>
                     )}
                   </div>

@@ -1,7 +1,7 @@
 {
   "gallery": {
-    "title": "Some of latest books",
-    "subtitle": "Book Gallery",
+    "title": "Insert Book Title",
+    "subtitle": "Select a Character",
     "galleryMenu": [
       {
         "title": "All Books"
@@ -21,7 +21,7 @@
     ],
     "galleryItem": [
       {
-        "image": "assets/images/book.png",
+        "image": "assets/images/book5.png",
         "title": "Things I Never Said",
         "subtitle": "Fiction",
         "id": "fiction",
@@ -91,7 +91,7 @@
         ]
       },
       {
-        "image": "assets/images/book5.jpg",
+        "image": "assets/images/book5.png",
         "title": "Leave The World Behind",
         "subtitle": "Comics",
         "id": "comics",
@@ -126,7 +126,7 @@
         ]
       },
       {
-        "image": "assets/images/book7.png",
+        "image": "assets/images/book5.png",
         "title": "The Wild Story",
         "subtitle": "History",
         "id": "history",
@@ -161,7 +161,7 @@
         ]
       },
       {
-        "image": "assets/images/book6.png",
+        "image": "assets/images/book5.png",
         "title": "The Fantasy Book",
         "subtitle": "Fantasy",
         "id": "fantasy",
@@ -196,7 +196,7 @@
         ]
       },
       {
-        "image": "assets/images/ctav2.jpg",
+        "image": "assets/images/book5.png",
         "title": "Fictional Authority",
         "subtitle": "Fiction",
         "id": "fiction",
@@ -231,7 +231,7 @@
         ]
       },
       {
-        "image": "assets/images/book3.png",
+        "image": "assets/images/book5.png",
         "title": "Old School Comics",
         "subtitle": "Comics",
         "id": "comics",
