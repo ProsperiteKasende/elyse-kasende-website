@@ -129,14 +129,14 @@ const Gallery = ({isBg}) => {
                     </h2>
                     <p>{data.subtitle}</p>
                   </div>
-                  <button
+                  {/* <button
                     type="button"
                     className="gallery__btn"
                     data-bs-toggle="modal"
                     onClick={() => handleShow(data)}
                   >
                     <TbArrowUpRight />
-                  </button>
+                  </button> */}
                 </div>
               </div>
             </div>
@@ -159,8 +159,8 @@ const Gallery = ({isBg}) => {
                       {selectedItem.clientMeta?.map((data, ii) => (
                         <div className="col-md-4">
                           <div className="client__meta">
-                            <p>{data.metaName}</p>
                             <h5>{data.metaContent}</h5>
+                            <p>{data.metaName}</p>
                           </div>
                         </div>
                       ))}
@@ -170,7 +170,7 @@ const Gallery = ({isBg}) => {
                   <div className="gallery__details">
                     {selectedItem.title && <h3>{selectedItem.title}</h3>}
                     {selectedItem.content && <p>{selectedItem.content}</p>}
-                    {selectedItem.detailList && (
+                    {/* {selectedItem.detailList && (
                       <ul>
                         {selectedItem.detailList?.map(
                           (data, i) =>
@@ -182,7 +182,7 @@ const Gallery = ({isBg}) => {
                             )
                         )}
                       </ul>
-                    )}
+                    )} */}
                   </div>
                 </div>
               </div>

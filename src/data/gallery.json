@@ -1,6 +1,6 @@
 {
   "gallery": {
-    "title": "Insert Book Title",
+    "title": "Meet the characters",
     "subtitle": "Select a Character",
     "galleryMenu": [
       {
@@ -21,23 +21,23 @@
     ],
     "galleryItem": [
       {
-        "image": "assets/images/book5.png",
-        "title": "Things I Never Said",
-        "subtitle": "Fiction",
+        "image": "assets/images/writer-4.png",
+        "title": "Placeholder Name",
+        "subtitle": "Age | Grade",
         "id": "fiction",
-        "content": "Maecenas sed tortor molestie, sagittis nibh sit amet, dapibus felis. Vivamus sed neque iaculis, ultrices nulla eu, venenatis dui. Praesent luctus urna eu dapibus pulvinar. Curabitur sed magna accumsan neque fermentum laoreet. Ut nunc.",
+        "content": "Maecenas sed tortor molestie, sagittis nibh sit amet, dapibus felis. Vivamus sed neque iaculis, ultrices nulla eu, venenatis dui. Praesent luctus urna eu dapibus pulvinar. Curabitur sed magna accumsan neque fermentum laoreet. Ut nunc. Maecenas sed tortor molestie, sagittis nibh sit amet, dapibus felis. Vivamus sed neque iaculis, ultrices nulla eu, venenatis dui. Praesent luctus urna eu dapibus pulvinar. Curabitur sed magna accumsan neque fermentum laoreet. Ut nunc.",
         "clientMeta": [
           {
-            "metaName": "Clients:",
-            "metaContent": "Jane Austen"
+            "metaName": "14 years old",
+            "metaContent": "Age:"
           },
           {
-            "metaName": "Category:",
-            "metaContent": "Fiction"
+            "metaName": "Indigo",
+            "metaContent": "Favorite Color:"
           },
           {
-            "metaName": "Published On:",
-            "metaContent": "August 05, 2023"
+            "metaName": "Drawing, rollerskating",
+            "metaContent": "Hobbies:"
           }
         ],
         "detailList": [
@@ -56,9 +56,9 @@
         ]
       },
       {
-        "image": "assets/images/book5.png",
-        "title": "Man Holding Book",
-        "subtitle": "Fantasy",
+        "image": "assets/images/writer-4.png",
+        "title": "Placeholder Name",
+        "subtitle": "Age | Grade",
         "id": "fantasy",
         "content": "Maecenas sed tortor molestie, sagittis nibh sit amet, dapibus felis. Vivamus sed neque iaculis, ultrices nulla eu, venenatis dui. Praesent luctus urna eu dapibus pulvinar. Curabitur sed magna accumsan neque fermentum laoreet. Ut nunc.",
         "clientMeta": [
@@ -91,9 +91,9 @@
         ]
       },
       {
-        "image": "assets/images/book5.png",
-        "title": "Leave The World Behind",
-        "subtitle": "Comics",
+        "image": "assets/images/writer-4.png",
+        "title": "Placeholder Name",
+        "subtitle": "Age | Grade",
         "id": "comics",
         "content": "Maecenas sed tortor molestie, sagittis nibh sit amet, dapibus felis. Vivamus sed neque iaculis, ultrices nulla eu, venenatis dui. Praesent luctus urna eu dapibus pulvinar. Curabitur sed magna accumsan neque fermentum laoreet. Ut nunc.",
         "clientMeta": [
@@ -126,9 +126,9 @@
         ]
       },
       {
-        "image": "assets/images/book5.png",
-        "title": "The Wild Story",
-        "subtitle": "History",
+        "image": "assets/images/writer-4.png",
+        "title": "Placeholder Name",
+        "subtitle": "Age | Grade",
         "id": "history",
         "content": "Maecenas sed tortor molestie, sagittis nibh sit amet, dapibus felis. Vivamus sed neque iaculis, ultrices nulla eu, venenatis dui. Praesent luctus urna eu dapibus pulvinar. Curabitur sed magna accumsan neque fermentum laoreet. Ut nunc.",
         "clientMeta": [
@@ -161,9 +161,9 @@
         ]
       },
       {
-        "image": "assets/images/book5.png",
-        "title": "The Fantasy Book",
-        "subtitle": "Fantasy",
+        "image": "assets/images/writer-4.png",
+        "title": "Placeholder Name",
+        "subtitle": "Age | Grade",
         "id": "fantasy",
         "content": "Maecenas sed tortor molestie, sagittis nibh sit amet, dapibus felis. Vivamus sed neque iaculis, ultrices nulla eu, venenatis dui. Praesent luctus urna eu dapibus pulvinar. Curabitur sed magna accumsan neque fermentum laoreet. Ut nunc.",
         "clientMeta": [
@@ -196,9 +196,9 @@
         ]
       },
       {
-        "image": "assets/images/book5.png",
-        "title": "Fictional Authority",
-        "subtitle": "Fiction",
+        "image": "assets/images/writer-4.png",
+        "title": "Placeholder Name",
+        "subtitle": "Age | Grade",
         "id": "fiction",
         "content": "Maecenas sed tortor molestie, sagittis nibh sit amet, dapibus felis. Vivamus sed neque iaculis, ultrices nulla eu, venenatis dui. Praesent luctus urna eu dapibus pulvinar. Curabitur sed magna accumsan neque fermentum laoreet. Ut nunc.",
         "clientMeta": [
@@ -231,9 +231,9 @@
         ]
       },
       {
-        "image": "assets/images/book5.png",
-        "title": "Old School Comics",
-        "subtitle": "Comics",
+        "image": "assets/images/writer-4.png",
+        "title": "Placeholder Name",
+        "subtitle": "Age | Grade",
         "id": "comics",
         "content": "Maecenas sed tortor molestie, sagittis nibh sit amet, dapibus felis. Vivamus sed neque iaculis, ultrices nulla eu, venenatis dui. Praesent luctus urna eu dapibus pulvinar. Curabitur sed magna accumsan neque fermentum laoreet. Ut nunc.",
         "clientMeta": [
