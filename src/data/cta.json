@@ -31,5 +31,21 @@
     "text1": "Readers reviews",
     "text2": "is self explanatory – 5/5",
     "icon": "assets/icons/star.svg"
+  },
+  "meetCharacters": {
+    "backgroundImage": "assets/images/ctav4.jpg",
+    "title": "Meet the characters",
+    "subtitle": "and find out which you're most like.",
+    "text": "Get to know their stories and friendships along the way.",
+    "btnText": "Meet Them All",
+    "videoURL": ""
+  },
+  "takeQuiz": {
+    "backgroundImage": "assets/images/ctav4.jpg",
+    "title": "Take the quiz",
+    "subtitle": "to find out which you're most like.",
+    "text": "Get to know their stories and friendships along the way.",
+    "btnText": "Meet Them All",
+    "videoURL": ""
   }
 }

@@ -5,6 +5,7 @@ import data from "../data/gallery.json";
 import {Button, Modal} from "react-bootstrap";
 import {FiCheck} from "react-icons/fi";
 import {IoCloseSharp} from "react-icons/io5";
+import Ctav4 from "./ctav4Copy";
 
 const Gallery = ({isBg}) => {
   const {gallery} = data;
@@ -189,6 +190,9 @@ const Gallery = ({isBg}) => {
             </div>
           </Modal>
         )}
+      </div>
+      <div className="mt-5">
+        <Ctav4 />
       </div>
     </section>
   );

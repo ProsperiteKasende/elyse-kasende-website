@@ -6,7 +6,6 @@ import AllBlogs from "../all-blogs";
 import AuthorV2 from "../authorv2";
 import Gallery from "../gallery";
 import Bookcharacters from "../bookcharacters";
-import Ctav4 from "../ctav4Copy";
 
 const SingleBookCharacters = ({headerv3, footer}) => {
   const {menuv2} = footer;
@@ -19,7 +18,6 @@ const SingleBookCharacters = ({headerv3, footer}) => {
       {/* <AuthorV2 isBg="" /> */}
       {/* <Gallery /> */}
       <Bookcharacters />
-      <Ctav4 />
       <Footer isBg="" menu={menuv2} />
     </>
   );
