@@ -18,7 +18,7 @@ const SingleBookCharacters = ({headerv3, footer}) => {
       {/* <AuthorV2 isBg="" /> */}
       {/* <Gallery /> */}
       <Bookcharacters />
-      <Footer isBg="" menu={menuv2} />
+      <Footer isBg="yes" menu={menuv2} />
     </>
   );
 };

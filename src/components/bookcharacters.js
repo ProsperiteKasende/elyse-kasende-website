@@ -117,6 +117,7 @@ const Gallery = ({isBg}) => {
                   src={data.image}
                   alt="gallery img"
                   data-bs-toggle="modal"
+                  className="translateEffect1"
                   onClick={() => handleShow(data)}
                 />
                 <div className="gallery-title-wrapper">
@@ -191,9 +192,9 @@ const Gallery = ({isBg}) => {
           </Modal>
         )}
       </div>
-      <div className="mt-5">
+      {/* <div className="mt-5">
         <Ctav4 />
-      </div>
+      </div> */}
     </section>
   );
 };

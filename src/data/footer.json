@@ -23,11 +23,6 @@
         "link": "/author",
         "title": "Author",
         "isDropdown": false
-      },
-      {
-        "link": "/events",
-        "title": "Events",
-        "isDropdown": false
       }
     ],
     "menuv2": [
@@ -49,11 +44,6 @@
       {
         "link": "/author",
         "title": "Author",
-        "isDropdown": false
-      },
-      {
-        "link": "/events",
-        "title": "Events",
         "isDropdown": false
       }
     ],

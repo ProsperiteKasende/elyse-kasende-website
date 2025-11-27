@@ -20,11 +20,6 @@
         "link": "author",
         "title": "Author",
         "isDropdown": false
-      },
-      {
-        "link": "/events",
-        "title": "Events",
-        "isDropdown": false
       }
     ]
   },
@@ -146,11 +141,6 @@
       {
         "link": "/author",
         "title": "Author",
-        "isDropdown": false
-      },
-      {
-        "link": "/events",
-        "title": "Events",
         "isDropdown": false
       }
     ]
