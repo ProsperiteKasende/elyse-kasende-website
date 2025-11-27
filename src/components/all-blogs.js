@@ -6,7 +6,6 @@ import {Link} from "react-router-dom";
 import {MdKeyboardArrowLeft, MdKeyboardArrowRight} from "react-icons/md";
 
 const AllBlogs = ({isBg, bookData}) => {
-  // const {blog} = data;
   return (
     <section
       id="books"
@@ -36,57 +35,18 @@ const AllBlogs = ({isBg, bookData}) => {
             >
               <article className="blog__single-post h-100 translateEffect1">
                 <div className="blog__single-post__image">
-                  <Link to={data.link}>
+                  <Link
+                    to={`/${bookData.blog.title ? "characters" : "books"}/${
+                      data.slug
+                    }`}
+                  >
                     <img className="img-fluid" src={data.image} alt="Blog 01" />
                   </Link>
                 </div>
-                {/* <div className="blog__single-post__body">
-                  <div className="blog__single-post__content">
-                    <h2 className="fs-4">
-                      <Link to="/single-blog">{data.title}</Link>
-                    </h2>
-                    <p className="m-0">{data.description}</p>
-                  </div>
-                  <div className="blog__single-post__meta">
-                    <div className="d-flex gap-2 align-items-center">
-                      <RiTimeFill />
-                      {data.date}
-                    </div>
-                    <div className="d-flex align-items-center gap-2">
-                      <FaComment />
-                      <a href="#">Comment(05)</a>
-                    </div>
-                  </div>
-                </div> */}
               </article>
             </div>
           ))}
         </div>
-        {/* <div className="blog__pagination">
-          <nav aria-label="Page navigation example">
-            <ul className="pagination">
-              <li className="page-item">
-                <Link to="/#" aria-label="Previous">
-                  <MdKeyboardArrowLeft />
-                </Link>
-              </li>
-              <li className="page-item">
-                <Link to="/#">1</Link>
-              </li>
-              <li className="page-item">
-                <Link to="/#">2</Link>
-              </li>
-              <li className="page-item">
-                <Link to="/#">3</Link>
-              </li>
-              <li className="page-item">
-                <Link to="/#" aria-label="Next">
-                  <MdKeyboardArrowRight />
-                </Link>
-              </li>
-            </ul>
-          </nav>
-        </div> */}
       </div>
     </section>
   );

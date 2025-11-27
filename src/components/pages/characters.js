@@ -12,7 +12,6 @@ const AllEvent = ({headerv3, footer}) => {
     <>
       <Header header={headerv3} />
       <Breadcrumbs isBg="yes" title="Meet the Characters" />
-      {/* <AllEvents isBg="" /> */}
       <AllBlogs isBg="" bookData={bookData} />
       <Footer isBg="yes" menu={menuv2} />
     </>

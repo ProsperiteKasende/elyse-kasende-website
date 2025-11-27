@@ -69,7 +69,7 @@ const Footer = ({menu, isBg}) => {
                       <a href={socialLink.facebook}>
                         <img
                           className="img-fluid"
-                          src="assets/icons/facebook.svg"
+                          src="/assets/icons/facebook.svg"
                           alt="icon"
                           width="25"
                           height="25"
@@ -84,7 +84,7 @@ const Footer = ({menu, isBg}) => {
                       <a href={socialLink.twitter}>
                         <img
                           className="img-fluid"
-                          src="assets/icons/twitter.svg"
+                          src="/assets/icons/twitter.svg"
                           alt="icon"
                           width="25"
                           height="25"
@@ -99,7 +99,7 @@ const Footer = ({menu, isBg}) => {
                       <a href={socialLink.linkedin}>
                         <img
                           className="img-fluid"
-                          src="assets/icons/linkedin.svg"
+                          src="/assets/icons/linkedin.svg"
                           alt="icon"
                           width="25"
                           height="25"
@@ -114,7 +114,7 @@ const Footer = ({menu, isBg}) => {
                       <a href={socialLink.youtube}>
                         <img
                           className="img-fluid"
-                          src="assets/icons/youtube-play.svg"
+                          src="/assets/icons/youtube-play.svg"
                           alt="icon"
                           width="25"
                           height="25"
@@ -129,7 +129,7 @@ const Footer = ({menu, isBg}) => {
                       <a href={socialLink.whatsapp}>
                         <img
                           className="img-fluid"
-                          src="assets/icons/whatsapp.svg"
+                          src="/assets/icons/whatsapp.svg"
                           alt="icon"
                           width="25"
                           height="25"

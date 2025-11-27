@@ -5,28 +5,41 @@
     "allBlog": "All blog",
     "blogList": [
       {
+        "title": "Best(ish) Friends",
+        "slug": "best-ish-friends",
         "image": "/assets/images/chapter-preview/1.jpg",
-        "link": "/single-blog"
+        "bookDesc": "Lorem ipsum",
+        "chapterTitle": "Main title",
+        "chapterSubTitle": "Little title",
+        "firstLetter": "K",
+        "chapterText": ["Lorem ipsum", "Lorem ipsum", "Lorem ipsum"]
       },
       {
+        "title": "(Un)Materialistic",
+        "slug": "unmaterialistic",
         "image": "/assets/images/chapter-preview/1.jpg",
-        "link": "/single-blog"
+        "bookDesc": "",
+        "chapterTitle": "",
+        "chapterSubTitle": "",
+        "chapterText": []
       },
       {
+        "title": "(Mis)Fitting In",
+        "slug": "misfitting-in",
         "image": "/assets/images/chapter-preview/1.jpg",
-        "link": "/single-blog"
+        "bookDesc": "",
+        "chapterTitle": "",
+        "chapterSubTitle": "",
+        "chapterText": []
       },
       {
+        "title": "Middle School Missionaries",
+        "slug": "middle-school-missionaries",
         "image": "/assets/images/chapter-preview/1.jpg",
-        "link": "/single-blog"
-      },
-      {
-        "image": "/assets/images/chapter-preview/1.jpg",
-        "link": "/single-blog"
-      },
-      {
-        "image": "/assets/images/chapter-preview/1.jpg",
-        "link": "/single-blog"
+        "bookDesc": "",
+        "chapterTitle": "",
+        "chapterSubTitle": "",
+        "chapterText": []
       }
     ]
   }

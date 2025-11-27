@@ -1,32 +1,73 @@
 {
   "blog": {
-    "title": "to meet the characters",
-    "subtitle": "Choose a book",
+    "title": "Choose a book to",
+    "subtitle": "Meet the Characters",
     "allBlog": "All blog",
     "blogList": [
       {
+        "title": "Best(ish) Friends",
+        "slug": "best-ish-friends",
         "image": "/assets/images/chapter-preview/1.jpg",
-        "link": "/single-book-characters"
+        "characters": [
+          {
+            "image": "/assets/images/writer-4.png",
+            "title": "Diamond Kisudila",
+            "subtitle": "13 years old | 7th Grade",
+            "content": "Maecenas sed tortor molestie, sagittis nibh sit amet, dapibus felis. Vivamus sed neque iaculis, ultrices nulla eu, venenatis dui. Praesent luctus urna eu dapibus pulvinar. Curabitur sed magna accumsan neque fermentum laoreet. Ut nunc. Maecenas sed tortor molestie, sagittis nibh sit amet, dapibus felis. Vivamus sed neque iaculis, ultrices nulla eu, venenatis dui. Praesent luctus urna eu dapibus pulvinar. Curabitur sed magna accumsan neque fermentum laoreet. Ut nunc.",
+            "clientMeta": [
+              {
+                "metaContent": "Age:",
+                "metaName": "13 years old"
+              },
+              {
+                "metaContent": "Favorite Color:",
+                "metaName": "Indigo"
+              },
+              {
+                "metaContent": "Hobbies:",
+                "metaName": "Drawing, rollerskating"
+              }
+            ]
+          },
+          {
+            "image": "/assets/images/writer-4.png",
+            "title": "Jenni-Kay Walker",
+            "subtitle": "13 years old | 7th Grade",
+            "content": "Maecenas sed tortor molestie, sagittis nibh sit amet, dapibus felis. Vivamus sed neque iaculis, ultrices nulla eu, venenatis dui. Praesent luctus urna eu dapibus pulvinar. Curabitur sed magna accumsan neque fermentum laoreet. Ut nunc. Maecenas sed tortor molestie, sagittis nibh sit amet, dapibus felis. Vivamus sed neque iaculis, ultrices nulla eu, venenatis dui. Praesent luctus urna eu dapibus pulvinar. Curabitur sed magna accumsan neque fermentum laoreet. Ut nunc.",
+            "clientMeta": [
+              {
+                "metaContent": "Age:",
+                "metaName": "13 years old"
+              },
+              {
+                "metaContent": "Favorite Color:",
+                "metaName": "Pink"
+              },
+              {
+                "metaContent": "Hobbies:",
+                "metaName": "Gaming"
+              }
+            ]
+          }
+        ]
       },
       {
+        "title": "(Un)Materialistic",
+        "slug": "unmaterialistic",
         "image": "/assets/images/chapter-preview/1.jpg",
-        "link": "/single-book-characters"
+        "characters": []
       },
       {
+        "title": "(Mis)Fitting In",
+        "slug": "misfitting-in",
         "image": "/assets/images/chapter-preview/1.jpg",
-        "link": "/single-book-characters"
+        "characters": []
       },
       {
+        "title": "Middle School Missionaries",
+        "slug": "middle-school-missionaries",
         "image": "/assets/images/chapter-preview/1.jpg",
-        "link": "/single-book-characters"
-      },
-      {
-        "image": "/assets/images/chapter-preview/1.jpg",
-        "link": "/single-book-characters"
-      },
-      {
-        "image": "/assets/images/chapter-preview/1.jpg",
-        "link": "/single-book-characters"
+        "characters": []
       }
     ]
   }

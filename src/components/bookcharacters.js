@@ -7,7 +7,7 @@ import {FiCheck} from "react-icons/fi";
 import {IoCloseSharp} from "react-icons/io5";
 import Ctav4 from "./ctav4Copy";
 
-const Gallery = ({isBg}) => {
+const Gallery = ({isBg, book}) => {
   const {gallery} = data;
 
   const [show, setShow] = useState(false);
@@ -23,41 +23,41 @@ const Gallery = ({isBg}) => {
     setSelectedItem(null); // Reset selected item when closing
   };
 
-  useEffect(() => {
-    // Define the Isotope initialization function
-    const initializeIsotope = () => {
-      const grid = new Isotope(".gallery-active", {
-        itemSelector: ".grid-item",
-        percentPosition: true,
-        masonry: {
-          columnWidth: 1, // Adjust based on your grid layout
-        },
-      });
+  // useEffect(() => {
+  //   // Define the Isotope initialization function
+  //   const initializeIsotope = () => {
+  //     const grid = new Isotope(".gallery-active", {
+  //       itemSelector: ".grid-item",
+  //       percentPosition: true,
+  //       masonry: {
+  //         columnWidth: 1, // Adjust based on your grid layout
+  //       },
+  //     });
 
-      // Filter items on button click
-      const menuItems = document.querySelectorAll(".gallery__menu li");
-      menuItems.forEach((menuItem) => {
-        menuItem.addEventListener("click", (event) => {
-          const filterValue = menuItem.getAttribute("data-filter");
-          grid.arrange({filter: filterValue});
+  //     // Filter items on button click
+  //     const menuItems = document.querySelectorAll(".gallery__menu li");
+  //     menuItems.forEach((menuItem) => {
+  //       menuItem.addEventListener("click", (event) => {
+  //         const filterValue = menuItem.getAttribute("data-filter");
+  //         grid.arrange({filter: filterValue});
 
-          // Update active class on the menu items
-          menuItems.forEach((item) => item.classList.remove("active"));
-          menuItem.classList.add("active");
+  //         // Update active class on the menu items
+  //         menuItems.forEach((item) => item.classList.remove("active"));
+  //         menuItem.classList.add("active");
 
-          event.preventDefault();
-        });
-      });
-    };
+  //         event.preventDefault();
+  //       });
+  //     });
+  //   };
 
-    // Add event listener for window load
-    window.addEventListener("load", initializeIsotope);
+  //   // Add event listener for window load
+  //   window.addEventListener("load", initializeIsotope);
 
-    // Cleanup function
-    return () => {
-      window.removeEventListener("load", initializeIsotope);
-    };
-  }, []);
+  //   // Cleanup function
+  //   return () => {
+  //     window.removeEventListener("load", initializeIsotope);
+  //   };
+  // }, []);
 
   return (
     <section
@@ -73,7 +73,7 @@ const Gallery = ({isBg}) => {
                 data-aos-duration="1000"
                 data-aos-delay="150"
               >
-                {gallery.title}
+                Meet the Characters
               </span>
               <h2
                 className="display-6"
@@ -81,7 +81,7 @@ const Gallery = ({isBg}) => {
                 data-aos-duration="1000"
                 data-aos-delay="200"
               >
-                {gallery.subtitle}
+                Select a Character
               </h2>
               <div
                 className="section-divider divider-traingle"
@@ -92,26 +92,9 @@ const Gallery = ({isBg}) => {
             </div>
           </div>
         </div>
-        {/* <div className="gallery__menu">
-          <ul className="gallery__menu">
-            {gallery.galleryMenu?.map((data, i) => (
-              <li
-                key={i}
-                data-filter={data.title === "All Books" ? "*" : `.${data.title.toLowerCase()}`}
-                className={data.title === "All Books" ? "active" : ""}
-              >
-                {data.title}
-              </li>
-            ))}
-          </ul>
-
-        </div> */}
         <div className="gallery__area row gallery-active">
-          {gallery.galleryItem?.map((data, i) => (
-            <div
-              key={i}
-              className={`grid-item col-xl-4 col-lg-4 col-md-6 ${data.id}`}
-            >
+          {book.characters?.map((data, i) => (
+            <div key={i} className={`grid-item col-xl-4 col-lg-4 col-md-6`}>
               <div className="gallery__item m-15px-b m-15px-t">
                 <img
                   src={data.image}
@@ -131,14 +114,6 @@ const Gallery = ({isBg}) => {
                     </h2>
                     <p>{data.subtitle}</p>
                   </div>
-                  {/* <button
-                    type="button"
-                    className="gallery__btn"
-                    data-bs-toggle="modal"
-                    onClick={() => handleShow(data)}
-                  >
-                    <TbArrowUpRight />
-                  </button> */}
                 </div>
               </div>
             </div>
@@ -172,19 +147,6 @@ const Gallery = ({isBg}) => {
                   <div className="gallery__details">
                     {selectedItem.title && <h3>{selectedItem.title}</h3>}
                     {selectedItem.content && <p>{selectedItem.content}</p>}
-                    {/* {selectedItem.detailList && (
-                      <ul>
-                        {selectedItem.detailList?.map(
-                          (data, i) =>
-                            data.title && (
-                              <li key={i}>
-                                <FiCheck />
-                                <p>{data.title}</p>
-                              </li>
-                            )
-                        )}
-                      </ul>
-                    )} */}
                   </div>
                 </div>
               </div>
@@ -192,9 +154,6 @@ const Gallery = ({isBg}) => {
           </Modal>
         )}
       </div>
-      {/* <div className="mt-5">
-        <Ctav4 />
-      </div> */}
     </section>
   );
 };

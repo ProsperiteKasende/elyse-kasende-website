@@ -7,7 +7,7 @@ import {socialLink} from "../global";
 import {Link} from "react-router-dom";
 import {Swiper, SwiperSlide} from "swiper/react";
 
-const Authorv4 = ({isBg}) => {
+const Authorv4 = ({isBg, book}) => {
   const {aboutv4} = data;
   useEffect(() => {
     GLightbox({
@@ -32,16 +32,16 @@ const Authorv4 = ({isBg}) => {
             data-aos-duration="1000"
             data-aos-delay="200"
           >
-            <div className="blog__single-post__image">
+            <div className="blog__single-post__image translateEffect1">
               <a
                 className="img-fluid glightbox-book"
-                href={aboutv4.image}
+                href={book.image}
                 data-glightbox="description: .book-preview; descPosition: right;"
               >
                 <img
                   className="img-fluid rounded shadow"
-                  src={aboutv4.image}
-                  alt={aboutv4.title}
+                  src={book.image}
+                  alt={book.title}
                   style={{cursor: "pointer"}}
                 />
               </a>
@@ -56,11 +56,9 @@ const Authorv4 = ({isBg}) => {
             data-aos-delay="200"
           >
             <h1 className="display-4 mb-4 pt-5 text-capitalize">
-              {aboutv4.title}
+              {book.title}
             </h1>
-            <p>{aboutv4.description}</p>
-            <p>{aboutv4.description}</p>
-            <p>{aboutv4.description}</p>
+            <p>{book.bookDesc}</p>
 
             <a
               href="/all-blog"
@@ -70,7 +68,7 @@ const Authorv4 = ({isBg}) => {
             </a>
             <a
               className="smooth button button__primary me-3 mt-4 mx-auto block glightbox-book"
-              href={aboutv4.image}
+              href={book.image}
               data-glightbox="description: .book-preview; descPosition: right;"
             >
               <span>Read the First Chapter</span>
@@ -87,23 +85,19 @@ const Authorv4 = ({isBg}) => {
                 <div className="col-xl-6 offset-xl-3 col-lg-10 offset-lg-1">
                   <div className="section-title-center text-center">
                     <span>Chapter 1</span>
-                    <h3 className="display-6 my-2">Chapter Title</h3>
-                    <p className="text-muted mb-5 fs-5">Other Chapter Title</p>
+                    <h3 className="display-6 my-2">{book.chapterTitle}</h3>
+                    <p className="text-muted mb-5 fs-5">
+                      {book.chapterSubTitle}
+                    </p>
                   </div>
                 </div>
               </div>
               <div>
-                <p className="first-letter">S</p>
+                <p className="first-letter">{book.firstLetter}</p>
               </div>
-              <p>{aboutv4.description}</p>
-              <p>{aboutv4.description}</p>
-              <p>{aboutv4.description}</p>
-              <p>{aboutv4.description}</p>
-              <p>{aboutv4.description}</p>
-              <p>{aboutv4.description}</p>
-              <p>{aboutv4.description}</p>
-              <p>{aboutv4.description}</p>
-              <p>{aboutv4.description}</p>
+              {book.chapterText?.map((para, i) => (
+                <p key={i}>{para}</p>
+              ))}
             </div>
           </div>
         </div>

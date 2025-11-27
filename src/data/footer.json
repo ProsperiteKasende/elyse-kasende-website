@@ -2,7 +2,7 @@
   "footer": {
     "copyright": "2025 All rights reserved | ",
     "name": "Elyse Kasende",
-    "icon": "assets/icons/heart.svg",
+    "icon": "/assets/icons/heart.svg",
     "menu": [
       {
         "link": "hero",
