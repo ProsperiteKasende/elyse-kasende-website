@@ -27,23 +27,10 @@ const Version01 = ({header, footer}) => {
     <>
       <Header header={header} />
       <Hero isBg="yes" />
-      {/* <Achieve isBg="" /> */}
       <ChapterPreview isBg="" />
-      {/* <Chapter isBg="yes" /> */}
-      {/* <Ctav4 isBg="" /> */}
       <Ctav4Copy isBg="" />
       <AuthorV3 isBg="" />
-      {/* <ChapterCopy isBg="yes" /> */}
-      {/* <Pricing isBg="yes" /> */}
-      {/* <Gallery isBg="" /> */}
       <Cta isBg="yes" />
-      {/* <Achievement isBg="yes" /> */}
-      {/* <FunFacts isBg="" /> */}
-      {/* <Booksv2 isBg="yes" /> */}
-      {/* <Ctav5 isBg="" /> */}
-      {/* <Testimonial isBg="yes" /> */}
-      {/* <Ctav4 isBg="" /> */}
-      {/* <Contact isBg="" /> */}
       <Footer isBg="" menu={menu} />
     </>
   );

@@ -1,24 +1,36 @@
 import React from "react";
 import MailchimpSubscribe from "react-mailchimp-subscribe";
 import data from "../data/cta.json";
-import { mailchimpLink } from "../global";
+import {mailchimpLink} from "../global";
+import {useState} from "react";
 
 //SUBSCRIBE FORM
-function SubscribeForm({ status, message, onValidated }) {
-  let email;
+function SubscribeForm({status, message, onValidated}) {
+  // let email;
+  const [email, setEmail] = useState("");
   const submit = (e) => {
     e.preventDefault();
+    if (!email) return;
     onValidated({
-      EMAIL: email.value,
+      // EMAIL: email.value,
+      EMAIL: email,
     });
   };
 
   return (
     <>
-      <input
+      {/* <input
         ref={(node) => (email = node)}
         type="email"
         placeholder="Your email"
+        required
+      /> */}
+      <input
+        type="email"
+        placeholder="Your email"
+        required
+        value={email}
+        onChange={(e) => setEmail(e.target.value)}
       />
       <br />
       <button
@@ -34,46 +46,39 @@ function SubscribeForm({ status, message, onValidated }) {
         {status === "error" && (
           <div
             className="alert alert-danger"
-            dangerouslySetInnerHTML={{ __html: message }}
+            dangerouslySetInnerHTML={{__html: message}}
           />
         )}
       </div>
       {status === "success" && (
         <div
           className="alert alert-success"
-          dangerouslySetInnerHTML={{ __html: message }}
+          dangerouslySetInnerHTML={{__html: message}}
         />
       )}
     </>
   );
 }
 
-const Cta = ({ isBg }) => {
-  const { cta } = data;
+const Cta = ({isBg}) => {
+  const {cta} = data;
   return (
     <section
       className={`cta section-padding ${isBg === "yes" ? "bg-one" : ""}`}
       id="cta"
-      style={{ backgroundImage: `url("${cta.backgroundImage}")` }}
+      style={{backgroundImage: `url("${cta.backgroundImage}")`}}
     >
       <div className="container">
         <div className="row justify-content-center cta__inner bg-one">
           <div className="col-lg-8">
             <div className="section-title-center mb-0 text-center">
-              <span
-              >
-                {cta.subtitle}
-              </span>
-              <h2
-                className="display-6"
-              >
-                {cta.title}
-              </h2>
+              <span>{cta.subtitle}</span>
+              <h2 className="display-6">{cta.title}</h2>
             </div>
             <div className="cta-form-box">
               <MailchimpSubscribe
                 url={mailchimpLink.link}
-                render={({ subscribe, status, message }) => (
+                render={({subscribe, status, message}) => (
                   <SubscribeForm
                     status={status}
                     message={message}

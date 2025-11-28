@@ -10,7 +10,8 @@ export const socialLink = {
   whatsapp: "https://www.whatsapp.com",
 };
 export const mailchimpLink = {
-  link: process.env.REACT_APP_MAILCHAIMP, // Add your mailchimp list link here
+  // link: process.env.REACT_APP_MAILCHIMP, // Add your mailchimp list link here
+  link: "https://app.us11.list-manage.com/subscribe/post-json?u=07c2821b1bf776eb4bf728a26&id=21c317dd0a&c=?",
 };
 export const contactFormAction = {
   link: process.env.REACT_APP_CONTACTFORM, // Add for link here from https://formspree.io
