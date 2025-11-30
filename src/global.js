@@ -1,5 +1,6 @@
 export const siteLogo = {
-  logo: "/assets/images/wonted-logo.png", // Add your site logo here
+  // logo: "/assets/images/wonted-logo.png", // Add your site logo here
+  logo: "/assets/images/elyse-k/ek-logo.png", // Add your site logo here
   alt: "Elyse Kasende", // Add your site name here
 };
 export const socialLink = {
