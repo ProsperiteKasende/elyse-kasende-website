@@ -7,7 +7,7 @@
       {
         "title": "Best(ish) Friends",
         "slug": "best-ish-friends",
-        "image": "/assets/images/chapter-preview/1.jpg",
+        "image": "/assets/images/elyse-k/bestish-friends-cover.jpg",
         "characters": [
           {
             "image": "/assets/images/writer-4.png",
@@ -54,19 +54,19 @@
       {
         "title": "(Un)Materialistic",
         "slug": "unmaterialistic",
-        "image": "/assets/images/chapter-preview/1.jpg",
+        "image": "/assets/images/elyse-k/unmaterialistic-cover.jpg",
         "characters": []
       },
       {
         "title": "(Mis)Fitting In",
         "slug": "misfitting-in",
-        "image": "/assets/images/chapter-preview/1.jpg",
+        "image": "/assets/images/elyse-k/misfitting-in-cover.jpg",
         "characters": []
       },
       {
         "title": "Middle School Missionaries",
         "slug": "middle-school-missionaries",
-        "image": "/assets/images/chapter-preview/1.jpg",
+        "image": "/assets/images/elyse-k/msm-cover.jpg",
         "characters": []
       }
     ]

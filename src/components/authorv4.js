@@ -58,10 +58,14 @@ const Authorv4 = ({isBg, book}) => {
             <h1 className="display-4 mb-4 pt-5 text-capitalize">
               {book.title}
             </h1>
-            <p>{book.bookDesc}</p>
+            <p className="fw-bolder">{book.descTitle}</p>
+            {book.bookDesc?.map((para, i) => (
+              <p key={i}>{para}</p>
+            ))}
 
             <a
-              href="/all-blog"
+              href={book.buyLink}
+              target="_blank"
               className="smooth button button__primary me-3 mt-4 mx-auto block"
             >
               <span>Buy Now</span>
@@ -84,7 +88,7 @@ const Authorv4 = ({isBg, book}) => {
               <div className="row mt-5">
                 <div className="col-xl-6 offset-xl-3 col-lg-10 offset-lg-1">
                   <div className="section-title-center text-center">
-                    <span>Chapter 1</span>
+                    <span>One</span>
                     <h3 className="display-6 my-2">{book.chapterTitle}</h3>
                     <p className="text-muted mb-5 fs-5">
                       {book.chapterSubTitle}

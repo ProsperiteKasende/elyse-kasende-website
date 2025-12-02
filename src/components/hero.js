@@ -1,6 +1,7 @@
 import React from "react";
 import MailchimpSubscribe from "react-mailchimp-subscribe";
 import data from "../data/hero.json";
+import bookData from "../data/bookpage.json";
 import {mailchimpLink} from "../global";
 import {Link} from "react-router-dom";
 
