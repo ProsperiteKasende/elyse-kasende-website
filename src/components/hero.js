@@ -56,6 +56,7 @@ function SubscribeForm({status, message, onValidated}) {
 
 const Hero = ({isBg}) => {
   const {herov1} = data;
+  const book = bookData.blog.blogList[2];
   return (
     // <!-- ========== Hero section start ========== -->
     <section
@@ -94,10 +95,10 @@ const Hero = ({isBg}) => {
           </div>
           <div className="col-lg-6">
             <div className="hero__images text-center">
-              <Link to="/">
+              <Link to={`books/${book.slug}`}>
                 <img
                   className="img-fluid translateEffect1"
-                  src={herov1.image}
+                  src={book.image}
                   alt=""
                 />
                 <div className="hero__images--badge">
