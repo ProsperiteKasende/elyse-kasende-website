@@ -130,3 +130,101 @@ p.first-letter::first-letter {
     background-color: $color-light;
   }
 }
+
+.glightbox-container {
+  padding: 20px;
+}
+
+@media (max-width: 768px) {
+  .glightbox-container {
+    overflow-y: auto !important;
+  }
+
+  .gcontainer,
+  .ginner-container,
+  .gslide,
+  .gslide-content {
+    height: auto !important;
+    max-height: none !important;
+    overflow: visible !important;
+    display: block !important;
+  }
+
+  .glightbox-container,
+  .gslide,
+  .gcontainer {
+    background: white !important;
+  }
+
+  .gdesc-inner,
+  .gslide-description p,
+  .gslide-description h2,
+  .gslide-description h1 {
+    color: #676768 !important; /* or your exact text color */
+  }
+
+  .gslide span {
+    color: $color-primary !important;
+  }
+
+  .gslide-description h3 {
+    color: $color-dark !important;
+  }
+
+  .gslide-media {
+    width: 100% !important;
+    height: auto !important;
+    max-height: none !important;
+    margin: 0px 0px 10px 0px !important;
+    padding: 20px;
+  }
+
+  .gslide-media img {
+    width: 100% !important;
+    height: auto !important;
+    max-height: none !important;
+    object-fit: cover !important;
+    display: block !important;
+    // padding: 20px;
+  }
+
+  .gslide-description {
+    position: relative !important;
+    width: 100% !important;
+    height: auto !important;
+    max-height: none !important;
+    overflow: visible !important;
+    padding: 20px !important;
+    background: transparent !important;
+  }
+
+  .glightbox-clean .gslide-description {
+    background: transparent !important;
+  }
+
+  body.glightbox-open {
+    overflow: auto !important;
+  }
+
+  .ginner-container {
+    display: block !important;
+    flex-direction: column !important;
+    gap: 20px !important;
+    padding: 0 !important;
+  }
+
+  .gslide-content {
+    display: block !important;
+  }
+
+  .glightbox-container .gclose,
+  .glightbox-mobile .gclose {
+    position: fixed !important;
+    top: 15px !important;
+    right: 15px !important;
+    left: auto !important;
+    z-index: 999999 !important;
+    opacity: 1 !important;
+    visibility: visible !important;
+  }
+}
