@@ -55,9 +55,7 @@ const Authorv4 = ({isBg, book}) => {
             data-aos-duration="1000"
             data-aos-delay="200"
           >
-            <h1 className="display-4 mb-4 pt-5 text-capitalize">
-              {book.title}
-            </h1>
+            <h1 className="display-4 mb-4 pt-5">{book.title}</h1>
             <p className="fw-bolder">{book.descTitle}</p>
             {book.bookDesc?.map((para, i) => (
               <p key={i}>{para}</p>
