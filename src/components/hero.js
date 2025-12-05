@@ -98,7 +98,7 @@ const Hero = ({isBg}) => {
               <Link to={`books/${book.slug}`}>
                 <img
                   className="img-fluid translateEffect1"
-                  src={book.image}
+                  src={herov1.image}
                   alt=""
                 />
                 <div className="hero__images--badge">

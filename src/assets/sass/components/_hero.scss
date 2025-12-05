@@ -54,6 +54,7 @@
   &__images {
     position: relative;
     margin-left: 60px;
+    // width: 30vw;
     @include respond(laptop) {
       margin-left: 0;
     }
