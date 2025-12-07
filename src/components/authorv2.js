@@ -58,7 +58,7 @@ const AuthorV2 = ({isBg}) => {
           {/* <!-- author image area end --> */}
           {/* <!-- author content area start --> */}
           <div
-            className="col-lg-6"
+            className="col-lg-6 pt-lg-5"
             data-aos="fade-left"
             data-aos-duration="1000"
             data-aos-delay="200"
@@ -76,7 +76,7 @@ const AuthorV2 = ({isBg}) => {
                 </div>
               </div>
               <ul className="social-icon mt-3">
-                {socialLink.facebook === "" ? (
+                {/* {socialLink.facebook === "" ? (
                   ""
                 ) : (
                   <li>
@@ -120,23 +120,29 @@ const AuthorV2 = ({isBg}) => {
                       />
                     </a>
                   </li>
-                )}
-                {socialLink.youtube === "" ? (
+                )} */}
+                {/* {socialLink.youtube === "" ? (
                   ""
                 ) : (
-                  <li>
-                    <a href={socialLink.youtube}>
+                  // <li>
+                  <a
+                    className="smooth button button__primary me-3"
+                    href={socialLink.youtube}
+                  >
+                    <span>
                       <img
                         className="img-fluid"
-                        src="assets/icons/youtube-play.svg"
+                        src="/assets/icons/youtube-play.svg"
                         alt="icon"
                         width="25"
                         height="25"
                       />
-                    </a>
-                  </li>
-                )}
-                {socialLink.whatsapp === "" ? (
+                    </span>
+                    <span className="ps-2">My channel</span>
+                  </a>
+                  // </li>
+                )} */}
+                {/* {socialLink.whatsapp === "" ? (
                   ""
                 ) : (
                   <li>
@@ -150,7 +156,7 @@ const AuthorV2 = ({isBg}) => {
                       />
                     </a>
                   </li>
-                )}
+                )} */}
               </ul>
             </div>
           </div>

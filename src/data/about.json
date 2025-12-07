@@ -2,7 +2,7 @@
   "about": {
     "title": "Learn about the book writer",
     "subtitle": "ABOUT AUTHOR",
-    "image": "/assets/images/author.png",
+    "image": "/assets/images/elyse-k/author-pic.png",
     "videoURL": "https://www.youtube.com/watch?v=ksImBkJNQt8",
     "userinfo": {
       "name": "Michale John",
@@ -19,7 +19,7 @@
   "aboutv2": {
     "title": "Learn about the book writer",
     "subtitle": "ABOUT AUTHOR",
-    "image": "/assets/images/achive.png",
+    "image": "/assets/images/elyse-k/author-pic.jpg",
     "videoURL": "https://www.youtube.com/watch?v=ksImBkJNQt8",
     "description": "Elyse Kasende is a confident and creative young author who loves God. She was homeschooled in Georgia, where she lives with her parents and three younger brothers. When she’s not writing or illustrating, you’ll find her sewing a new outfit, rollerskating, or dreaming up her next project.",
     "userinfo": [

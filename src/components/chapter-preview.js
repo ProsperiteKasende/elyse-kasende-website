@@ -6,6 +6,7 @@ import "swiper/css/autoplay";
 import "swiper/css/pagination";
 import {Swiper, SwiperSlide} from "swiper/react";
 import data from "../data/chapterPreview.json";
+import bookData from "../data/bookpage.json";
 
 const ChapterPreview = ({isBg}) => {
   const {chapterPreview} = data;
@@ -54,19 +55,15 @@ const ChapterPreview = ({isBg}) => {
                 },
               }}
             >
-              {chapterPreview.chapters.map((data, i) => (
+              {bookData.blog.blogList.map((data, i) => (
                 <SwiperSlide key={i}>
                   <div className="swiper-slide p-5px-lr translateEffect2">
                     <a
-                      href="/single-blog"
+                      href={`books/${data.slug}`}
                       className=""
                       // data-glightbox={`description: .custom-desc${i}; descPosition: right;`}
                     >
-                      <img
-                        className="chapter-img img-fluid"
-                        src={data.image}
-                        alt={data.title}
-                      />
+                      <img className="chapter-img img-fluid" src={data.image} />
                     </a>
                     {/* <div className={`glightbox-desc custom-desc${i}`}>
                       <h3 className="mb-4 text-center">{data.title}</h3>

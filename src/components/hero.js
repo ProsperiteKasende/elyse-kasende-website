@@ -71,8 +71,8 @@ const Hero = ({isBg}) => {
       <div className="circle x4"></div>
       <div className="circle x5"></div>
       <div className="container">
-        <div className="row align-items-center">
-          <div className="col-lg-6 m-0px-b md-m-30px-b ps-lg-5">
+        <div className="row align-items-center justify-content-center">
+          <div className="col-lg-6 m-0px-b md-m-30px-b ">
             <div className="hero__content position-relative">
               <div className="badge-text mb-2 text-uppercase">
                 {herov1.subtitle}
@@ -93,7 +93,7 @@ const Hero = ({isBg}) => {
               /> */}
             </div>
           </div>
-          <div className="col-lg-6">
+          <div className="col-lg-4">
             <div className="hero__images text-center">
               <Link to={`books/${book.slug}`}>
                 <img

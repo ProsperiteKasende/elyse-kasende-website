@@ -172,5 +172,24 @@
   }
 }
 .modal-content {
-  max-width: 750px;
+  // max-width: 750px;
+}
+
+.gallery__inpormation__wrapper {
+  display: flex;
+  flex-direction: row;
+  gap: 30px;
+  align-items: flex-start;
+
+  @include respond(tablet) {
+    flex-direction: column;
+  }
+  @media (max-width: 992px) {
+    flex-direction: column !important;
+    align-items: center; // optional but usually looks better
+  }
+}
+
+.gallery__thumb {
+  flex: 0 0 40%;
 }

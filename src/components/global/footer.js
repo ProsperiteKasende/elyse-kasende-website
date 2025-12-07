@@ -62,7 +62,7 @@ const Footer = ({menu, isBg}) => {
               </div>
               <div className="col-lg-3 d-flex justify-content-center align-items-center mb-3 mb-lg-0 justify-content-lg-end">
                 <ul className="social-icon">
-                  {socialLink.facebook === "" ? (
+                  {/* {socialLink.facebook === "" ? (
                     ""
                   ) : (
                     <li>
@@ -76,8 +76,8 @@ const Footer = ({menu, isBg}) => {
                         />
                       </a>
                     </li>
-                  )}
-                  {socialLink.twitter === "" ? (
+                  )} */}
+                  {/* {socialLink.twitter === "" ? (
                     ""
                   ) : (
                     <li>
@@ -91,8 +91,8 @@ const Footer = ({menu, isBg}) => {
                         />
                       </a>
                     </li>
-                  )}
-                  {socialLink.linkedin === "" ? (
+                  )} */}
+                  {/* {socialLink.linkedin === "" ? (
                     ""
                   ) : (
                     <li>
@@ -106,12 +106,17 @@ const Footer = ({menu, isBg}) => {
                         />
                       </a>
                     </li>
-                  )}
+                  )} */}
                   {socialLink.youtube === "" ? (
                     ""
                   ) : (
-                    <li>
-                      <a href={socialLink.youtube}>
+                    // <li>
+                    <a
+                      className="smooth button button__primary me-3"
+                      href={socialLink.youtube}
+                      target="_blank"
+                    >
+                      <span>
                         <img
                           className="img-fluid"
                           src="/assets/icons/youtube-play.svg"
@@ -119,10 +124,12 @@ const Footer = ({menu, isBg}) => {
                           width="25"
                           height="25"
                         />
-                      </a>
-                    </li>
+                      </span>
+                      <span className="ps-2">My channel</span>
+                    </a>
+                    // </li>
                   )}
-                  {socialLink.whatsapp === "" ? (
+                  {/* {socialLink.whatsapp === "" ? (
                     ""
                   ) : (
                     <li>
@@ -136,7 +143,7 @@ const Footer = ({menu, isBg}) => {
                         />
                       </a>
                     </li>
-                  )}
+                  )} */}
                 </ul>
               </div>
             </div>
@@ -146,7 +153,8 @@ const Footer = ({menu, isBg}) => {
             <div className="row">
               <div className="col-12">
                 <p className="m-0 text-center">
-                  &copy; {footer.copyright}
+                  &copy; {new Date().getFullYear()} All rights reserved | Elyse
+                  Kasende
                   {/* <img
                     className="img-fluid"
                     src={footer.icon}
@@ -156,7 +164,7 @@ const Footer = ({menu, isBg}) => {
                   /> */}
                   {/* by{" "} */}
                   {/* <a href="https://themeforest.net/user/themeatelier"> */}
-                  {footer.name}
+                  {/* {footer.name} */}
                   {/* </a> */}
                 </p>
               </div>

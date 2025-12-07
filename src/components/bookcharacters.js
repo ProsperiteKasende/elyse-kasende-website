@@ -131,22 +131,24 @@ const Gallery = ({isBg, book}) => {
                   <div className="gallery__thumb">
                     <img src={selectedItem.image} alt={selectedItem.title} />
                   </div>
-                  {selectedItem.clientMeta && (
-                    <div className="gallery__client__meta row">
-                      {selectedItem.clientMeta?.map((data, ii) => (
-                        <div className="col-md-4">
-                          <div className="client__meta">
-                            <h5>{data.metaContent}</h5>
-                            <p>{data.metaName}</p>
+                  <div className="gallery_info">
+                    {selectedItem.clientMeta && (
+                      <div className="gallery__client__meta row">
+                        {selectedItem.clientMeta?.map((data, ii) => (
+                          <div className="col-md-4">
+                            <div className="client__meta">
+                              <h5>{data.metaContent}</h5>
+                              <p>{data.metaName}</p>
+                            </div>
                           </div>
-                        </div>
-                      ))}
-                      <hr className="hr" />
+                        ))}
+                        <hr className="hr" />
+                      </div>
+                    )}
+                    <div className="gallery__details">
+                      {selectedItem.title && <h3>{selectedItem.title}</h3>}
+                      {selectedItem.content && <p>{selectedItem.content}</p>}
                     </div>
-                  )}
-                  <div className="gallery__details">
-                    {selectedItem.title && <h3>{selectedItem.title}</h3>}
-                    {selectedItem.content && <p>{selectedItem.content}</p>}
                   </div>
                 </div>
               </div>

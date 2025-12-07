@@ -4,11 +4,11 @@ export const siteLogo = {
   alt: "Elyse Kasende", // Add your site name here
 };
 export const socialLink = {
-  facebook: "https://www.facebook.com",
-  twitter: "https://www.twitter.com",
-  linkedin: "https://www.linkedin.com",
-  youtube: "https://www.youtube.com",
-  whatsapp: "https://www.whatsapp.com",
+  // facebook: "https://www.facebook.com",
+  // twitter: "https://www.twitter.com",
+  // linkedin: "https://www.linkedin.com",
+  youtube: "https://www.youtube.com/@ElyseKasende",
+  // whatsapp: "https://www.whatsapp.com",
 };
 export const mailchimpLink = {
   // link: process.env.REACT_APP_MAILCHIMP, // Add your mailchimp list link here
