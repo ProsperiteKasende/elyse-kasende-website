@@ -120,7 +120,7 @@ const Gallery = ({isBg, book}) => {
           ))}
         </div>
         {selectedItem && (
-          <Modal size="lg" show={show} onHide={handleClose}>
+          <Modal size="lg" show={show} onHide={handleClose} centered>
             <div className="gallery">
               <div className="modal-main">
                 <Button className="close-btn" onClick={handleClose}>

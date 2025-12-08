@@ -10,10 +10,137 @@
         "image": "/assets/images/elyse-k/bestish-friends-cover.jpg",
         "characters": [
           {
-            "image": "/assets/images/writer-4.png",
+            "image": "/assets/images/elyse-k/bestish-characters/Diamond.png",
             "title": "Diamond Kisudila",
             "subtitle": "13 years old | 7th Grade",
-            "content": "Maecenas sed tortor molestie, sagittis nibh sit amet, dapibus felis. Vivamus sed neque iaculis, ultrices nulla eu, venenatis dui. Praesent luctus urna eu dapibus pulvinar. Curabitur sed magna accumsan neque fermentum laoreet. Ut nunc. Maecenas sed tortor molestie, sagittis nibh sit amet, dapibus felis. Vivamus sed neque iaculis, ultrices nulla eu, venenatis dui. Praesent luctus urna eu dapibus pulvinar. Curabitur sed magna accumsan neque fermentum laoreet. Ut nunc.",
+            "content": "Creative, quirky, and a little blunt, Diamond is an introvert and an artist. Socializing isn't her specialty, but she knows that once she's mastered the art of people-watching and people-analyzation, she'll be a pro.",
+            "clientMeta": [
+              {
+                "metaContent": "Age:",
+                "metaName": "13 years old"
+              },
+              {
+                "metaContent": "Favorite Color:",
+                "metaName": "Indigo & Electric Blue"
+              },
+              {
+                "metaContent": "Hobbies:",
+                "metaName": "Drawing, rollerskating"
+              }
+            ]
+          },
+          {
+            "image": "/assets/images/elyse-k/bestish-characters/Jenni.png",
+            "title": "Jenni-Kay Walker",
+            "subtitle": "13 years old | 7th Grade",
+            "content": "People-pleaser Jenni-Kay can pretty much get along with anyone. She's friendly, tries to be agreeable, and loves performing arts (with a side of video games). At the end of the day, she really just wants to be likeable to everyone.",
+            "clientMeta": [
+              {
+                "metaContent": "Age:",
+                "metaName": "13 years old"
+              },
+              {
+                "metaContent": "Favorite Color:",
+                "metaName": "Pink & Black"
+              },
+              {
+                "metaContent": "Hobbies:",
+                "metaName": "Acting & Gaming"
+              }
+            ]
+          },
+          {
+            "image": "/assets/images/elyse-k/bestish-characters/Eva.png",
+            "title": "Eva Lopez",
+            "subtitle": "12 years old | 7th Grade",
+            "content": "Sweet, bubbly Eva cares about everyone. She always makes sure that everyone is happy and gets along. She's the mediator who helps everyone to understand each other and is always looking at the bright side.",
+            "clientMeta": [
+              {
+                "metaContent": "Age:",
+                "metaName": "12 years old"
+              },
+              {
+                "metaContent": "Favorite Color:",
+                "metaName": "Yellow"
+              },
+              {
+                "metaContent": "Hobbies:",
+                "metaName": "Journalism & Exploring outdoors"
+              }
+            ]
+          },
+          {
+            "image": "/assets/images/elyse-k/bestish-characters/Ruby.png",
+            "title": "Rubianne Williams",
+            "subtitle": "12 years old | 7th Grade",
+            "content": "Ruby is outgoing and kind, curious and always ready for adventure. Making friends comes easy with her positive, upbeat personality that never gets old. Sometimes her mouth works a little faster than her brain, but it usually works out for everyone's good.",
+            "clientMeta": [
+              {
+                "metaContent": "Age:",
+                "metaName": "12 years old"
+              },
+              {
+                "metaContent": "Favorite Color:",
+                "metaName": "Fuchsia"
+              },
+              {
+                "metaContent": "Hobbies:",
+                "metaName": "Singing, Acting, Sports"
+              }
+            ]
+          },
+          {
+            "image": "/assets/images/elyse-k/bestish-characters/Robyn.png",
+            "title": "Robyn Brown",
+            "subtitle": "14 years old | 8th Grade",
+            "content": "Kind and honest, Robyn is usually the voice of wisdom among her friends. Her gentle but firm way of standing up for what's right is admired by some and annoying to others — but hey, someone's got to do it.",
+            "clientMeta": [
+              {
+                "metaContent": "Age:",
+                "metaName": "14 years old"
+              },
+              {
+                "metaContent": "Favorite Color:",
+                "metaName": "Art, Singing"
+              },
+              {
+                "metaContent": "Hobbies:",
+                "metaName": "Lavender, Gold, and Brown"
+              }
+            ]
+          },
+          {
+            "image": "/assets/images/elyse-k/bestish-characters/Katerina.png",
+            "title": "Katerina Bentovsky",
+            "subtitle": "13 years old | 8th Grade",
+            "content": "Katerina is always focused on the task at hand. She tolerates no distractions and is always seeking to serve justice. Her matter-of-fact attitude can come off as cold and anti-social to others, but deep down, she is a good friend.",
+            "clientMeta": [
+              {
+                "metaContent": "Age:",
+                "metaName": "13 years old"
+              },
+              {
+                "metaContent": "Favorite Color:",
+                "metaName": "Blue-gray"
+              },
+              {
+                "metaContent": "Hobbies:",
+                "metaName": "Reading"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "(Un)Materialistic",
+        "slug": "unmaterialistic",
+        "image": "/assets/images/elyse-k/unmaterialistic-cover.jpg",
+        "characters": [
+          {
+            "image": "/assets/images/elyse-k/bestish-characters/Diamond.png",
+            "title": "Diamond Kisudila",
+            "subtitle": "13 years old | 7th Grade",
+            "content": "Creative, quirky, and a little blunt, Diamond is an introvert and an artist. Socializing isn't her specialty, but she knows that once she's mastered the art of people-watching and people-analyzation, she'll be a pro.",
             "clientMeta": [
               {
                 "metaContent": "Age:",
@@ -30,10 +157,257 @@
             ]
           },
           {
-            "image": "/assets/images/writer-4.png",
+            "image": "/assets/images/elyse-k/bestish-characters/Jenni.png",
             "title": "Jenni-Kay Walker",
             "subtitle": "13 years old | 7th Grade",
-            "content": "Maecenas sed tortor molestie, sagittis nibh sit amet, dapibus felis. Vivamus sed neque iaculis, ultrices nulla eu, venenatis dui. Praesent luctus urna eu dapibus pulvinar. Curabitur sed magna accumsan neque fermentum laoreet. Ut nunc. Maecenas sed tortor molestie, sagittis nibh sit amet, dapibus felis. Vivamus sed neque iaculis, ultrices nulla eu, venenatis dui. Praesent luctus urna eu dapibus pulvinar. Curabitur sed magna accumsan neque fermentum laoreet. Ut nunc.",
+            "content": "People-pleaser Jenni-Kay can pretty much get along with anyone. She's friendly, tries to be agreeable, and loves performing arts (with a side of video games). At the end of the day, she really just wants to be likeable to everyone.",
+            "clientMeta": [
+              {
+                "metaContent": "Age:",
+                "metaName": "13 years old"
+              },
+              {
+                "metaContent": "Favorite Color:",
+                "metaName": "Pink & Black"
+              },
+              {
+                "metaContent": "Hobbies:",
+                "metaName": "Acting & Gaming"
+              }
+            ]
+          },
+          {
+            "image": "/assets/images/elyse-k/bestish-characters/Eva.png",
+            "title": "Eva Lopez",
+            "subtitle": "12 years old | 7th Grade",
+            "content": "Sweet, bubbly Eva cares about everyone. She always makes sure that everyone is happy and gets along. She's the mediator who helps everyone to understand each other and is always looking at the bright side.",
+            "clientMeta": [
+              {
+                "metaContent": "Age:",
+                "metaName": "12 years old"
+              },
+              {
+                "metaContent": "Favorite Color:",
+                "metaName": "Yellow"
+              },
+              {
+                "metaContent": "Hobbies:",
+                "metaName": "Journalism & Exploring outdoors"
+              }
+            ]
+          },
+          {
+            "image": "/assets/images/elyse-k/bestish-characters/Ruby.png",
+            "title": "Rubianne Williams",
+            "subtitle": "12 years old | 7th Grade",
+            "content": "Ruby is outgoing and kind, curious and always ready for adventure. Making friends comes easy with her positive, upbeat personality that never gets old. Sometimes her mouth works a little faster than her brain, but it usually works out for everyone's good.",
+            "clientMeta": [
+              {
+                "metaContent": "Age:",
+                "metaName": "12 years old"
+              },
+              {
+                "metaContent": "Favorite Color:",
+                "metaName": "Fuchsia"
+              },
+              {
+                "metaContent": "Hobbies:",
+                "metaName": "Singing, Acting, Sports"
+              }
+            ]
+          },
+          {
+            "image": "/assets/images/elyse-k/bestish-characters/Robyn.png",
+            "title": "Robyn Brown",
+            "subtitle": "14 years old | 8th Grade",
+            "content": "Kind and honest, Robyn is usually the voice of wisdom among her friends. Her gentle but firm way of standing up for what's right is admired by some and annoying to others — but hey, someone's got to do it.",
+            "clientMeta": [
+              {
+                "metaContent": "Age:",
+                "metaName": "14 years old"
+              },
+              {
+                "metaContent": "Favorite Color:",
+                "metaName": "Art, Singing"
+              },
+              {
+                "metaContent": "Hobbies:",
+                "metaName": "Lavender, Gold, and Brown"
+              }
+            ]
+          },
+          {
+            "image": "/assets/images/elyse-k/bestish-characters/Katerina.png",
+            "title": "Katerina Bentovsky",
+            "subtitle": "13 years old | 8th Grade",
+            "content": "Katerina is always focused on the task at hand. She tolerates no distractions and is always seeking to serve justice. Her matter-of-fact attitude can come off as cold and anti-social to others, but deep down, she is a good friend.",
+            "clientMeta": [
+              {
+                "metaContent": "Age:",
+                "metaName": "13 years old"
+              },
+              {
+                "metaContent": "Favorite Color:",
+                "metaName": "Blue-gray"
+              },
+              {
+                "metaContent": "Hobbies:",
+                "metaName": "Reading"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "(Mis)Fitting In",
+        "slug": "misfitting-in",
+        "image": "/assets/images/elyse-k/misfitting-in-cover.jpg",
+        "characters": [
+          {
+            "image": "/assets/images/elyse-k/misfitting-characters/Diamond.png",
+            "title": "Diamond Kisudila",
+            "subtitle": "13 years old | 8th Grade",
+            "content": "Quirky and creative, Diamond is an introvert with a talent for observing more than she says. She’d rather stay out of the spotlight, but her quiet kindness has a way of reaching people without her ever meaning to.",
+            "clientMeta": [
+              {
+                "metaContent": "Age:",
+                "metaName": "13 years old"
+              },
+              {
+                "metaContent": "Favorite Color:",
+                "metaName": "Indigo & Electric Blue"
+              },
+              {
+                "metaContent": "Hobbies:",
+                "metaName": "Drawing, Customizing Sneakers"
+              }
+            ]
+          },
+          {
+            "image": "/assets/images/elyse-k/misfitting-characters/Jenni.png",
+            "title": "Jenni-Kay Walker",
+            "subtitle": "14 years old | 8th Grade",
+            "content": "Jenni-Kay is warm, bubbly, and hoping for a fresh start. After spending so much time on the outside, she’s eager to make friends again—sometimes so eager that she glosses over things just to keep the peace.",
+            "clientMeta": [
+              {
+                "metaContent": "Age:",
+                "metaName": "14 years old"
+              },
+              {
+                "metaContent": "Favorite Color:",
+                "metaName": "Pink & Black"
+              },
+              {
+                "metaContent": "Hobbies:",
+                "metaName": "Gaming, Acting"
+              }
+            ]
+          },
+          {
+            "image": "/assets/images/elyse-k/misfitting-characters/Taylor.png",
+            "title": "Taylor Evans",
+            "subtitle": "13 years old | 8th Grade",
+            "content": "Quiet, edgy, and a little bit prickly, Taylor tends to speak through eye-rolls more than words. She keeps to herself and plays it cool, but even she knows that moods don’t last forever—and maybe hers won’t either.",
+            "clientMeta": [
+              {
+                "metaContent": "Age:",
+                "metaName": "13 years old"
+              },
+              {
+                "metaContent": "Favorite Color:",
+                "metaName": "Green, Purple"
+              },
+              {
+                "metaContent": "Hobbies:",
+                "metaName": "Skateboarding, Music"
+              }
+            ]
+          },
+          {
+            "image": "/assets/images/elyse-k/misfitting-characters/Viktorie.png",
+            "title": "Viktorie Freeman",
+            "subtitle": "14 years old | 8th Grade",
+            "content": "Bubbly, friendly, and impossible to ignore, Viktorie lights up every room she enters. She’s quick to speak her mind and keeps everyone in check, always calling out what doesn’t feel right—whether people like it or not.",
+            "clientMeta": [
+              {
+                "metaContent": "Age:",
+                "metaName": "14 years old"
+              },
+              {
+                "metaContent": "Favorite Color:",
+                "metaName": "Orange"
+              },
+              {
+                "metaContent": "Hobbies:",
+                "metaName": "Sewing, Baking, Crafts"
+              }
+            ]
+          },
+          {
+            "image": "/assets/images/elyse-k/misfitting-characters/Eva.png",
+            "title": "Eva Lopez",
+            "subtitle": "13 years old | 8th Grade",
+            "content": "Sweet and bubbly, Eva still cares about everyone—but she’s changing. As her popularity grows, she’s becoming a social butterfly, often drifting away from her misfit friends. She’s charming and upbeat, but now she’s learning that being “cool” sometimes comes at a cost.",
+            "clientMeta": [
+              {
+                "metaContent": "Age:",
+                "metaName": "13 years old"
+              },
+              {
+                "metaContent": "Favorite Color:",
+                "metaName": "Yellow"
+              },
+              {
+                "metaContent": "Hobbies:",
+                "metaName": "Journalism, Shopping"
+              }
+            ]
+          },
+          {
+            "image": "/assets/images/elyse-k/misfitting-characters/McKayla.png",
+            "title": "McKayla Jones",
+            "subtitle": "13 years old | 8th Grade",
+            "content": "Bubbly, friendly, and genuinely kind, McKayla uses her voice to stand up for what’s right. She lights up every room with her warmth and sincerity, inspiring others with her heart as much as her smile.",
+            "clientMeta": [
+              {
+                "metaContent": "Age:",
+                "metaName": "13 years old"
+              },
+              {
+                "metaContent": "Favorite Color:",
+                "metaName": "Baby Blue"
+              },
+              {
+                "metaContent": "Hobbies:",
+                "metaName": "Socializing"
+              }
+            ]
+          },
+          {
+            "image": "/assets/images/elyse-k/misfitting-characters/Gabriella.png",
+            "title": "Gabriella Martinez",
+            "subtitle": "14 years old | 8th Grade",
+            "content": "Logical, clever, and a little more “together” than her friends, Gabriella often wonders if she truly fits in. She’s confident and thoughtful, always thinking a few steps ahead—even if it sometimes makes her feel a little out of sync with her misfit crew.",
+            "clientMeta": [
+              {
+                "metaContent": "Age:",
+                "metaName": "14 years old"
+              },
+              {
+                "metaContent": "Favorite Color:",
+                "metaName": "Marigold"
+              },
+              {
+                "metaContent": "Hobbies:",
+                "metaName": "Reading Sci-fi"
+              }
+            ]
+          },
+          {
+            "image": "/assets/images/elyse-k/misfitting-characters/Camilla.png",
+            "title": "Camilla Johnson",
+            "subtitle": "13 years old | 8th Grade",
+            "content": "Quiet and dreamy, Camilla speaks softly but feels deeply. She treasures poetry, cats, and the cozy moments she shares with her friends. Shy yet loyal, she values being herself and surrounds herself with people who appreciate her gentle, whimsical heart.",
             "clientMeta": [
               {
                 "metaContent": "Age:",
@@ -45,29 +419,178 @@
               },
               {
                 "metaContent": "Hobbies:",
-                "metaName": "Gaming"
+                "metaName": "Thrifting, sewing, art, poetry"
               }
             ]
           }
         ]
       },
       {
-        "title": "(Un)Materialistic",
-        "slug": "unmaterialistic",
-        "image": "/assets/images/elyse-k/unmaterialistic-cover.jpg",
-        "characters": []
-      },
-      {
-        "title": "(Mis)Fitting In",
-        "slug": "misfitting-in",
-        "image": "/assets/images/elyse-k/misfitting-in-cover.jpg",
-        "characters": []
-      },
-      {
         "title": "Middle School Missionaries",
         "slug": "middle-school-missionaries",
         "image": "/assets/images/elyse-k/msm-cover.png",
-        "characters": []
+        "characters": [
+          {
+            "image": "/assets/images/elyse-k/msm-characters/Zoey.png",
+            "title": "Zoey Smith",
+            "subtitle": "13 years old | 8th Grade",
+            "content": "Girly-girl Zoey Smith is a sweet, kind, and encouraging rule-follower. She's got a quirky sense of fashion, with all her outfits including something pink and sparkly, not to mention her signature accessory: Pastel-pink high-top sneakers! She's memorized a ton of Bible verses, and is always ready to help her friends navigate their problems with God's Word.",
+            "clientMeta": [
+              {
+                "metaContent": "Age:",
+                "metaName": "13 years old"
+              },
+              {
+                "metaContent": "Favorite Color:",
+                "metaName": "Pastel Pink"
+              },
+              {
+                "metaContent": "Hobbies:",
+                "metaName": "Drawing, Acting, Sewing"
+              }
+            ]
+          },
+          {
+            "image": "/assets/images/elyse-k/msm-characters/Rihanna.png",
+            "title": "Rihanna Anderson",
+            "subtitle": "13 years old | 8th Grade",
+            "content": "Rihanna Anderson is a bright, bubbly extrovert, almost always cheerful and chirpy! She enjoys just about anything as long as it's fun, and, of course, she can't go a day without a little bit of video games! She always brings some fun and laughter to the situation, but she knows when it's time to be serious. She's always ready to share her Faith, and she's not ashamed.",
+            "clientMeta": [
+              {
+                "metaContent": "Age:",
+                "metaName": "13 years old"
+              },
+              {
+                "metaContent": "Favorite Color:",
+                "metaName": "Red"
+              },
+              {
+                "metaContent": "Hobbies:",
+                "metaName": "Dancing, Singing, Gaming"
+              }
+            ]
+          },
+          {
+            "image": "/assets/images/elyse-k/msm-characters/JJ.png",
+            "title": "Jessica Jordan",
+            "subtitle": "14 years old | 8th Grade",
+            "content": "Monotone Jessica Jordan, or JJ for short, is quiet and shy –– unless she strongly believes that something needs to be said. When she's not in an epic game of soccer or basketball, she's baking delicious sweets for her friends and family. Although she can hold quite a grudge, and is very stubborn about what she thinks is right, JJ is open to learning how to be more like Jesus.",
+            "clientMeta": [
+              {
+                "metaContent": "Age:",
+                "metaName": "14 years old"
+              },
+              {
+                "metaContent": "Favorite Color:",
+                "metaName": "Turquoise"
+              },
+              {
+                "metaContent": "Hobbies:",
+                "metaName": "Sports and Baking"
+              }
+            ]
+          },
+          {
+            "image": "/assets/images/elyse-k/msm-characters/Cameron.png",
+            "title": "Cameron Santiago",
+            "subtitle": "13 years old | 8th Grade",
+            "content": "Cameron Santiago is the most popular girl in school, and makes sure everyone knows it. She especially goes out of her way to bully Zoey and Rihanna, yet is secretly best friends with JJ. But honestly, Cameron is tired of all the attention and hypocrisy of being popular, and can't wait to get this last year of middle school over with. All she has to do is get through this year without anyone figuring out who she really is.",
+            "clientMeta": [
+              {
+                "metaContent": "Age:",
+                "metaName": "13 years old"
+              },
+              {
+                "metaContent": "Favorite Color:",
+                "metaName": "Camo Green"
+              },
+              {
+                "metaContent": "Hobbies:",
+                "metaName": "Engineering"
+              }
+            ]
+          },
+          {
+            "image": "/assets/images/elyse-k/msm-characters/Lexys.png",
+            "title": "Lexys Samson",
+            "subtitle": "13 years old | 8th Grade",
+            "content": "Lexys Samson is the lucky new girl who gets to be Cameron Santiago's side kick. This girl is a blunt and bossy bully, determined to live up to Cameron's standard as a popular girl –– and maybe go above and beyond Cameron and take her place. But until then, Lexys is focused on her target for the year: picking on her new arch nemesis, Rihanna Anderson.",
+            "clientMeta": [
+              {
+                "metaContent": "Age:",
+                "metaName": "13 years old"
+              },
+              {
+                "metaContent": "Favorite Color:",
+                "metaName": "Mustard Yellow"
+              },
+              {
+                "metaContent": "Hobbies:",
+                "metaName": "Cleaning, Writing, and Sewing"
+              }
+            ]
+          },
+          {
+            "image": "/assets/images/elyse-k/msm-characters/Brooke.png",
+            "title": "Brooke Miller",
+            "subtitle": "13 years old | 8th Grade",
+            "content": "Rebellious, reckless, rowdy Brooke Miller is always getting into trouble. Her small, innocent appearance (and young, adorable voice) may fool some, until they become the victim of one of her mastermind pranks. Surprisingly, Brooke is extremely smart, but she knows from experience that people prefer troublemakers to nerds . . . right?",
+            "clientMeta": [
+              {
+                "metaContent": "Age:",
+                "metaName": "13 years old"
+              },
+              {
+                "metaContent": "Favorite Color:",
+                "metaName": "Lime Green"
+              },
+              {
+                "metaContent": "Hobbies:",
+                "metaName": "Solving puzzles"
+              }
+            ]
+          },
+          {
+            "image": "/assets/images/elyse-k/msm-characters/Emily.png",
+            "title": "Emily Stone",
+            "subtitle": "15 years old | 8th Grade",
+            "content": "Cool, cute, and carefree Emily Stone is fun and friendly, and is always after the latest trends. She has a rebellious streak that most people overlook –– until something goes wrong, and she's the first one to be blamed. But usually, Emily is pretty good-natured –– at least, she seems to be.",
+            "clientMeta": [
+              {
+                "metaContent": "Age:",
+                "metaName": "15 years old"
+              },
+              {
+                "metaContent": "Favorite Color:",
+                "metaName": "Indigo and Black"
+              },
+              {
+                "metaContent": "Hobbies:",
+                "metaName": "Drawing and Shopping"
+              }
+            ]
+          },
+          {
+            "image": "/assets/images/elyse-k/msm-characters/Cashmere.png",
+            "title": "Cashmere Bentovsky",
+            "subtitle": "13 years old | 8th Grade",
+            "content": "Cashmere Bentovsky keeps to herself, and her pessimistic attitude doesn't attract many friends. But that doesn't bother Cashmere. Her one and only goal for 8th grade is to somehow become popular before the year is over. She has to make the most of 8th grade, because she knows that high school isn't going to go well for her. And she will find a way to get what she wants. She always does.",
+            "clientMeta": [
+              {
+                "metaContent": "Age:",
+                "metaName": "13 years old"
+              },
+              {
+                "metaContent": "Favorite Color:",
+                "metaName": "Dark Black"
+              },
+              {
+                "metaContent": "Hobbies:",
+                "metaName": "Picking on people"
+              }
+            ]
+          }
+        ]
       }
     ]
   }
