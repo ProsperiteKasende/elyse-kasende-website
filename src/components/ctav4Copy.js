@@ -20,7 +20,7 @@ const Ctav4 = ({isBg}) => {
     >
       <div className="container">
         <div className="row">
-          <div className="col-md-6 mb-4 mb-lg-0 ctav4__content">
+          <div className="col-md-6 mb-4 mb-lg-0 ctav4__content ">
             <h3
               className="display-3"
               data-aos="fade-up"
