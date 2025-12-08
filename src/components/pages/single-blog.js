@@ -1,9 +1,6 @@
-import React from "react";
-
 import Header from "../global/header";
 import Footer from "../global/footer";
 import Breadcrumbs from "../breadcrumbs";
-import SingleBlogs from "../single-blogs";
 import Authorv4 from "../authorv4.js";
 import bookData from "../../data/bookpage.json";
 import {useParams} from "react-router-dom";

@@ -1,7 +1,6 @@
 import Header from "../global/header";
 import Footer from "../global/footer";
 import Breadcrumbs from "../breadcrumbs";
-import AllEvents from "../all-events";
 import AllBlogs from "../all-blogs";
 import bookData from "../../data/characterpage.json";
 

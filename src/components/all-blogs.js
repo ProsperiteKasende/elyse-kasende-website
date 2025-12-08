@@ -1,9 +1,4 @@
-import React from "react";
-import {RiTimeFill} from "react-icons/ri";
-import {FaComment} from "react-icons/fa";
-import data from "../data/blog.json";
 import {Link} from "react-router-dom";
-import {MdKeyboardArrowLeft, MdKeyboardArrowRight} from "react-icons/md";
 
 const AllBlogs = ({isBg, bookData}) => {
   return (

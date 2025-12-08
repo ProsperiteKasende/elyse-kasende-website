@@ -1,14 +1,9 @@
 export const siteLogo = {
-  // logo: "/assets/images/wonted-logo.png", // Add your site logo here
   logo: "/assets/images/elyse-k/ek-logo.png", // Add your site logo here
   alt: "Elyse Kasende", // Add your site name here
 };
 export const socialLink = {
-  // facebook: "https://www.facebook.com",
-  // twitter: "https://www.twitter.com",
-  // linkedin: "https://www.linkedin.com",
   youtube: "https://www.youtube.com/@ElyseKasende",
-  // whatsapp: "https://www.whatsapp.com",
 };
 export const mailchimpLink = {
   // link: process.env.REACT_APP_MAILCHIMP, // Add your mailchimp list link here
