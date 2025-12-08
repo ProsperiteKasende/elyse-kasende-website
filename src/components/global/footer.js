@@ -1,5 +1,3 @@
-import React from "react";
-import CtaV3 from "../ctav3";
 import data from "../../data/footer.json";
 import {Link} from "react-scroll";
 import {siteLogo, socialLink} from "../../global";

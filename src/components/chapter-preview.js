@@ -58,58 +58,15 @@ const ChapterPreview = ({isBg}) => {
               {bookData.blog.blogList.map((data, i) => (
                 <SwiperSlide key={i}>
                   <div className="swiper-slide p-5px-lr translateEffect2">
-                    <a
-                      href={`books/${data.slug}`}
-                      className=""
-                      // data-glightbox={`description: .custom-desc${i}; descPosition: right;`}
-                    >
+                    <a href={`books/${data.slug}`} className="">
                       <img className="chapter-img img-fluid" src={data.image} />
                     </a>
-                    {/* <div className={`glightbox-desc custom-desc${i}`}>
-                      <h3 className="mb-4 text-center">{data.title}</h3>
-                      <p className="first-letter">{data.text1}</p>
-                      <p>{data.text2}</p>
-                      <p>{data.text3}</p>
-                      <p>{data.text4}</p>
-                      <p>{data.text5}</p>
-                    </div> */}
                   </div>
                 </SwiperSlide>
-                // <SwiperSlide key={i}>
-                //   <div className="swiper-slide p-5px-lr translateEffect2">
-                //     <a
-                //       href={data.image}
-                //       className="glightbox2"
-                //       data-glightbox={`description: .custom-desc${i}; descPosition: right;`}
-                //     >
-                //       <img
-                //         className="chapter-img img-fluid"
-                //         src={data.image}
-                //         alt={data.title}
-                //       />
-                //     </a>
-                //     <div className={`glightbox-desc custom-desc${i}`}>
-                //       <h3 className="mb-4 text-center">{data.title}</h3>
-                //       <p className="first-letter">{data.text1}</p>
-                //       <p>{data.text2}</p>
-                //       <p>{data.text3}</p>
-                //       <p>{data.text4}</p>
-                //       <p>{data.text5}</p>
-                //     </div>
-                //   </div>
-                // </SwiperSlide>
               ))}
             </Swiper>
           </div>
         </div>
-
-        {/* button */}
-        {/* <a
-          href="/all-blog"
-          className="smooth button button__primary me-3 mt-4 mx-auto block"
-        >
-          <span>More Books</span>
-        </a> */}
       </div>
     </section>
     // <!-- ========== Chapter preview section end ========== -->

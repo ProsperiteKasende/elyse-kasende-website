@@ -57,22 +57,7 @@ const Ctav4 = ({isBg}) => {
             data-aos-delay="250"
           >
             <div className="ctav4__video-btn">
-              {ctav4.videoURL === "" ? (
-                ""
-              ) : (
-                <>
-                  {/* <a href={ctav4.videoURL} className="glightbox3 video-btn">
-                    <FiPlay />
-                  </a> */}
-                  {/* <div className="promo-video">
-                    <div className="waves-block">
-                      <div className="waves wave-1"></div>
-                      <div className="waves wave-2"></div>
-                      <div className="waves wave-3"></div>
-                    </div>
-                  </div> */}
-                </>
-              )}
+              {ctav4.videoURL === "" ? "" : <></>}
             </div>
           </div>
         </div>

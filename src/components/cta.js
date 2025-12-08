@@ -19,12 +19,6 @@ function SubscribeForm({status, message, onValidated}) {
 
   return (
     <>
-      {/* <input
-        ref={(node) => (email = node)}
-        type="email"
-        placeholder="Your email"
-        required
-      /> */}
       <input
         type="email"
         placeholder="Your email"

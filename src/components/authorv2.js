@@ -18,15 +18,6 @@ const AuthorV2 = ({isBg}) => {
       className={`section-padding authorv2 ${isBg === "yes" ? "bg-one" : ""}`}
     >
       <div className="container">
-        {/* <div className="row">
-          <div className="col-xl-6 offset-xl-3 col-lg-10 offset-lg-1">
-            <div className="section-title-center text-center">
-              <span>{aboutv2.subtitle}</span>
-              <h2 className="display-6">{aboutv2.title}</h2>
-              <div className="section-divider divider-traingle"></div>
-            </div>
-          </div>
-        </div> */}
         <div className="row gx-5">
           {/* <!-- author image area start --> */}
           <div
@@ -37,22 +28,6 @@ const AuthorV2 = ({isBg}) => {
           >
             <div className="authorv2__image">
               <img className="img-fluid" src={aboutv2.image} alt="Author" />
-              {/* {aboutv2.videoURL === "" ? (
-                ""
-              ) : (
-                <>
-                  <a href={aboutv2.videoURL} className="glightbox3 video-btn">
-                    <FiPlay />
-                  </a>
-                  <div className="promo-video">
-                    <div className="waves-block">
-                      <div className="waves wave-1"></div>
-                      <div className="waves wave-2"></div>
-                      <div className="waves wave-3"></div>
-                    </div>
-                  </div>
-                </>
-              )} */}
             </div>
           </div>
           {/* <!-- author image area end --> */}
@@ -75,89 +50,7 @@ const AuthorV2 = ({isBg}) => {
                   ))}
                 </div>
               </div>
-              <ul className="social-icon mt-3">
-                {/* {socialLink.facebook === "" ? (
-                  ""
-                ) : (
-                  <li>
-                    <a href={socialLink.facebook}>
-                      <img
-                        className="img-fluid"
-                        src="assets/icons/facebook.svg"
-                        alt="icon"
-                        width="25"
-                        height="25"
-                      />
-                    </a>
-                  </li>
-                )}
-                {socialLink.twitter === "" ? (
-                  ""
-                ) : (
-                  <li>
-                    <a href={socialLink.twitter}>
-                      <img
-                        className="img-fluid"
-                        src="assets/icons/twitter.svg"
-                        alt="icon"
-                        width="25"
-                        height="25"
-                      />
-                    </a>
-                  </li>
-                )}
-                {socialLink.linkedin === "" ? (
-                  ""
-                ) : (
-                  <li>
-                    <a href={socialLink.linkedin}>
-                      <img
-                        className="img-fluid"
-                        src="assets/icons/linkedin.svg"
-                        alt="icon"
-                        width="25"
-                        height="25"
-                      />
-                    </a>
-                  </li>
-                )} */}
-                {/* {socialLink.youtube === "" ? (
-                  ""
-                ) : (
-                  // <li>
-                  <a
-                    className="smooth button button__primary me-3"
-                    href={socialLink.youtube}
-                  >
-                    <span>
-                      <img
-                        className="img-fluid"
-                        src="/assets/icons/youtube-play.svg"
-                        alt="icon"
-                        width="25"
-                        height="25"
-                      />
-                    </span>
-                    <span className="ps-2">My channel</span>
-                  </a>
-                  // </li>
-                )} */}
-                {/* {socialLink.whatsapp === "" ? (
-                  ""
-                ) : (
-                  <li>
-                    <a href={socialLink.whatsapp}>
-                      <img
-                        className="img-fluid"
-                        src="assets/icons/whatsapp.svg"
-                        alt="icon"
-                        width="25"
-                        height="25"
-                      />
-                    </a>
-                  </li>
-                )} */}
-              </ul>
+              <ul className="social-icon mt-3"></ul>
             </div>
           </div>
           {/* <!-- author content area end --> */}
