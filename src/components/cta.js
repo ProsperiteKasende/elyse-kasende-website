@@ -21,15 +21,17 @@ function SubscribeForm({status, message, onValidated}) {
     <>
       <input
         type="email"
-        placeholder="Your email"
+        placeholder="Coming Soon!"
         required
         value={email}
         onChange={(e) => setEmail(e.target.value)}
+        disabled
       />
       <br />
       <button
         className="w-100 button button__primary align-items-center aos-init"
         onClick={submit}
+        disabled
       >
         <span>Submit</span>
       </button>

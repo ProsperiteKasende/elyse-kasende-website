@@ -7,7 +7,7 @@ export const socialLink = {
 };
 export const mailchimpLink = {
   // link: process.env.REACT_APP_MAILCHIMP, // Add your mailchimp list link here
-  link: "https://app.us11.list-manage.com/subscribe/post?u=07c2821b1bf776eb4bf728a26&amp;id=21c317dd0a&amp;f_id=0002c7e3f0",
+  link: "https://app.us11.list-manage.com/subscribe/post-json?u=07c2821b1bf776eb4bf728a26&id=21c317dd0a&f_id=0002c7e3f0&c=?",
 };
 export const contactFormAction = {
   link: process.env.REACT_APP_CONTACTFORM, // Add for link here from https://formspree.io
