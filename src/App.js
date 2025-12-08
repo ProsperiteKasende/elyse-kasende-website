@@ -8,6 +8,7 @@ import Author from "./components/pages/author";
 import Characters from "./components/pages/characters";
 import AllBlog from "./components/pages/all-blog";
 import SingleBlog from "./components/pages/single-blog";
+
 import footerData from "./data/footer.json";
 import headerData from "./data/header.json";
 import SingleBookCharacters from "./components/pages/single-book-characters";
