@@ -1,0 +1,14 @@
+{
+  "files": {
+    "main.css": "/static/css/main.2462997b.css",
+    "main.js": "/static/js/main.ed328484.js",
+    "static/media/ChauncyPro.ttf": "/static/media/ChauncyPro.e7fd8bb094b225729ace.ttf",
+    "index.html": "/index.html",
+    "main.2462997b.css.map": "/static/css/main.2462997b.css.map",
+    "main.ed328484.js.map": "/static/js/main.ed328484.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.2462997b.css",
+    "static/js/main.ed328484.js"
+  ]
+}
