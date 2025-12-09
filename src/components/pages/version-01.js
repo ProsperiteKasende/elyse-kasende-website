@@ -16,8 +16,8 @@ const Version01 = ({header, footer}) => {
       <ChapterPreview isBg="" />
       <Ctav4Copy isBg="" />
       <AuthorV3 isBg="" />
-      <Cta isBg="yes" />
-      <Footer isBg="" menu={menu} />
+      {/* <Cta isBg="yes" /> */}
+      <Footer isBg="yes" menu={menu} />
     </>
   );
 };
