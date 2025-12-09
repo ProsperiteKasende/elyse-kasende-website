@@ -228,3 +228,29 @@ p.first-letter::first-letter {
     visibility: visible !important;
   }
 }
+@media (max-width: 768px) {
+  body.glightbox-open {
+    overflow: visible !important;
+  }
+
+  .glightbox-open .glightbox-container,
+  .glightbox-open .ginner-container,
+  .glightbox-open .gslide {
+    height: 100vh !important;
+    max-height: 100vh !important;
+    overflow-y: scroll !important;
+    -webkit-overflow-scrolling: touch !important;
+  }
+
+  .gcontainer,
+  .gslide-content {
+    height: auto !important;
+    max-height: none !important;
+  }
+
+  .gslide-media img {
+    // max-height: 40vh !important;
+    width: auto !important;
+    object-fit: contain !important;
+  }
+}
