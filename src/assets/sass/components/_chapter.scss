@@ -235,14 +235,14 @@ p.first-letter::first-letter {
     visibility: visible !important;
   }
 
-  .glightbox-open .glightbox-container,
-  .glightbox-open .ginner-container,
-  .glightbox-open .gslide {
-    height: 100vh !important;
-    max-height: 100vh !important;
-    overflow-y: scroll !important;
-    -webkit-overflow-scrolling: touch !important;
-  }
+  // .glightbox-open .glightbox-container,
+  // .glightbox-open .ginner-container,
+  // .glightbox-open .gslide {
+  //   height: 100vh !important;
+  //   max-height: 100vh !important;
+  //   overflow-y: scroll !important;
+  //   -webkit-overflow-scrolling: touch !important;
+  // }
 
   .gcontainer,
   .gslide-content {
@@ -250,13 +250,13 @@ p.first-letter::first-letter {
     max-height: none !important;
   }
 
-  .gslide,
-  .gslide-content,
-  .ginner-container {
-    height: auto !important;
-    max-height: none !important;
-    overflow: visible !important;
-  }
+  // .gslide,
+  // .gslide-content,
+  // .ginner-container {
+  //   height: auto !important;
+  //   max-height: none !important;
+  //   overflow: visible !important;
+  // }
 
   .gdesc-inner {
     height: auto !important;
