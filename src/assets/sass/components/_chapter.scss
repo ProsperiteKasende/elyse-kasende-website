@@ -136,6 +136,10 @@ p.first-letter::first-letter {
 }
 
 @media (max-width: 768px) {
+  body.glightbox-open {
+    overflow: visible !important;
+  }
+
   .glightbox-container {
     overflow-y: auto !important;
   }
@@ -229,9 +233,9 @@ p.first-letter::first-letter {
   }
 }
 @media (max-width: 768px) {
-  body.glightbox-open {
-    overflow: visible !important;
-  }
+  // body.glightbox-open {
+  //   overflow: visible !important;
+  // }
 
   .glightbox-open .glightbox-container,
   .glightbox-open .ginner-container,
@@ -248,27 +252,6 @@ p.first-letter::first-letter {
     max-height: none !important;
   }
 
-  .gslide-media img {
-    // max-height: 40vh !important;
-    width: auto !important;
-    object-fit: contain !important;
-  }
-}
-@media (max-width: 768px) {
-  /* Allow page scroll */
-  body.glightbox-open {
-    overflow: visible !important;
-  }
-
-  /* The REAL scroll container on mobile */
-  .glightbox-open .glightbox-container {
-    height: 100vh !important;
-    max-height: 100vh !important;
-    overflow-y: auto !important;
-    -webkit-overflow-scrolling: touch !important;
-  }
-
-  /* DO NOT force gslide or gslide-content to block — that breaks styling */
   .gslide,
   .gslide-content,
   .ginner-container {
@@ -277,7 +260,6 @@ p.first-letter::first-letter {
     overflow: visible !important;
   }
 
-  /* Prevent GLightbox from truncating chapter text */
   .gdesc-inner {
     height: auto !important;
     max-height: none !important;
@@ -285,18 +267,17 @@ p.first-letter::first-letter {
     padding-bottom: 40px !important;
   }
 
-  /* Fix mobile image height */
   .gslide-media img {
-    max-height: 45vh !important;
-    width: 100% !important;
+    // max-height: 40vh !important;
+    width: auto !important;
     object-fit: contain !important;
-  }
 
-  /* Make sure description retains styles */
-  .gslide-description {
-    width: 100% !important;
-    height: auto !important;
-    max-height: none !important;
-    overflow: visible !important;
+    /* Make sure description retains styles */
+    .gslide-description {
+      width: 100% !important;
+      height: auto !important;
+      max-height: none !important;
+      overflow: visible !important;
+    }
   }
 }
