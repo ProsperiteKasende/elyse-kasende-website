@@ -279,3 +279,15 @@ p.first-letter::first-letter {
     overflow: visible !important;
   }
 }
+
+@media (max-width: 768px) {
+  .hide {
+    display: none;
+  }
+  .translateEffect1 {
+    transform: none !important;
+  }
+  .disable-link {
+    pointer-events: none;
+  }
+}

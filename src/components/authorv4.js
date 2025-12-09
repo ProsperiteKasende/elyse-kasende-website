@@ -34,7 +34,7 @@ const Authorv4 = ({isBg, book}) => {
           >
             <div className="blog__single-post__image translateEffect1">
               <a
-                className="img-fluid glightbox-book"
+                className="img-fluid glightbox-book disable-link"
                 href={book.image}
                 data-glightbox="description: .book-preview; descPosition: right;"
               >
@@ -69,7 +69,7 @@ const Authorv4 = ({isBg, book}) => {
               <span>Buy Now</span>
             </a>
             <a
-              className="smooth button button__primary me-3 mt-4 mx-auto block glightbox-book"
+              className="smooth button button__primary me-3 mt-4 mx-auto block glightbox-book hide"
               href={book.image}
               data-glightbox="description: .book-preview; descPosition: right;"
             >
