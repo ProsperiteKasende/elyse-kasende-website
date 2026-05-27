@@ -151,8 +151,8 @@ const Footer = ({menu, isBg}) => {
             <div className="row">
               <div className="col-12">
                 <p className="m-0 text-center">
-                  &copy; {new Date().getFullYear()} All rights reserved | Elyse
-                  Kasende
+                  &copy; {new Date().getFullYear()} All rights reserved |
+                  Prosperity Elyse
                   {/* <img
                     className="img-fluid"
                     src={footer.icon}

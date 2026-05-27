@@ -1,6 +1,6 @@
 export const siteLogo = {
   logo: "/assets/images/elyse-k/ek-logo.png", // Add your site logo here
-  alt: "Elyse Kasende", // Add your site name here
+  alt: "Prosperity Elyse", // Add your site name here
 };
 export const socialLink = {
   youtube: "https://www.youtube.com/@ElyseKasende",

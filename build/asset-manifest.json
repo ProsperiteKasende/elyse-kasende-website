@@ -1,14 +1,14 @@
 {
   "files": {
     "main.css": "/static/css/main.d5cc7dc1.css",
-    "main.js": "/static/js/main.77ad2654.js",
+    "main.js": "/static/js/main.bda5643a.js",
     "static/media/ChauncyPro.ttf": "/static/media/ChauncyPro.e7fd8bb094b225729ace.ttf",
     "index.html": "/index.html",
     "main.d5cc7dc1.css.map": "/static/css/main.d5cc7dc1.css.map",
-    "main.77ad2654.js.map": "/static/js/main.77ad2654.js.map"
+    "main.bda5643a.js.map": "/static/js/main.bda5643a.js.map"
   },
   "entrypoints": [
     "static/css/main.d5cc7dc1.css",
-    "static/js/main.77ad2654.js"
+    "static/js/main.bda5643a.js"
   ]
 }
