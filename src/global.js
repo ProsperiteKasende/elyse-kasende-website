@@ -3,7 +3,7 @@ export const siteLogo = {
   alt: "Prosperity Elyse", // Add your site name here
 };
 export const socialLink = {
-  youtube: "https://www.youtube.com/@ElyseKasende",
+  youtube: "https://www.youtube.com/channel/UCFF12YUu0YOjkpsyHl5aMIg",
 };
 export const mailchimpLink = {
   // link: process.env.REACT_APP_MAILCHIMP, // Add your mailchimp list link here
