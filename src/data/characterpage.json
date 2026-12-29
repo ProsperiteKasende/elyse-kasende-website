@@ -426,6 +426,133 @@
         ]
       },
       {
+        "title": "(Kinda) Happy for You",
+        "slug": "kinda-happy-for-you",
+        "image": "/assets/images/elyse-k/kinda-happy-for-you-cover.jpeg",
+        "characters": [
+          {
+            "image": "/assets/images/elyse-k/kindahappy-characters/Diamond.png",
+            "title": "Diamond Kisudila",
+            "subtitle": "14 years old | 8th Grade",
+            "content": "Creative, confident, and a little unconventional, Diamond is an introvert who'd rather observe people than figure out how to interact with them. Between drawing, analyzing everyone's behavior, and delivering her signature sarcastic remarks, she's always got something going on in her head—even when she doesn't quite realize what's going on around her.",
+            "clientMeta": [
+              {
+                "metaContent": "Age:",
+                "metaName": "14 years old"
+              },
+              {
+                "metaContent": "Favorite Color:",
+                "metaName": "Indigo & Electric Blue"
+              },
+              {
+                "metaContent": "Hobbies:",
+                "metaName": "Drawing, Customizing Sneakers"
+              }
+            ]
+          },
+          {
+            "image": "/assets/images/elyse-k/kindahappy-characters/Jenni.png",
+            "title": "Jenni-Kay Walker",
+            "subtitle": "14 years old | 8th Grade",
+            "content": "Bubbly, expressive, and practically overflowing with words, Jenni-Kay is a people person who loves making friends and being included. She's a little dramatic, sometimes struggles with honesty when she's afraid of hurting someone's feelings, and is still figuring out how to balance keeping the peace with being genuine.",
+            "clientMeta": [
+              {
+                "metaContent": "Age:",
+                "metaName": "14 years old"
+              },
+              {
+                "metaContent": "Favorite Color:",
+                "metaName": "Pink & Black"
+              },
+              {
+                "metaContent": "Hobbies:",
+                "metaName": "Gaming, Acting"
+              }
+            ]
+          },
+          {
+            "image": "/assets/images/elyse-k/kindahappy-characters/Taylor.png",
+            "title": "Taylor Evans",
+            "subtitle": "13 years old | 8th Grade",
+            "content": "Edgy, artistic, and not exactly an open book, Taylor has a knack for expressing herself through her style more than her words. She's sarcastic, independent, and easily annoyed, but beneath her tough exterior is a girl who cares about her friendships more than she sometimes lets on.",
+            "clientMeta": [
+              {
+                "metaContent": "Age:",
+                "metaName": "13 years old"
+              },
+              {
+                "metaContent": "Favorite Color:",
+                "metaName": "Green, Purple"
+              },
+              {
+                "metaContent": "Hobbies:",
+                "metaName": "Skateboarding, Music"
+              }
+            ]
+          },
+          {
+            "image": "/assets/images/elyse-k/kindahappy-characters/Vikki.png",
+            "title": "Viktorie Freeman",
+            "subtitle": "14 years old | 8th Grade",
+            "content": "Outgoing, outspoken, and full of personality, Viktorie isn't afraid to tell people exactly what's on her mind. She's fiercely loyal to her friends and family, quick with a playful remark, and often finds herself playing the role of the responsible one—even when she'd rather avoid the drama herself.",
+            "clientMeta": [
+              {
+                "metaContent": "Age:",
+                "metaName": "14 years old"
+              },
+              {
+                "metaContent": "Favorite Color:",
+                "metaName": "Orange"
+              },
+              {
+                "metaContent": "Hobbies:",
+                "metaName": "Sewing, Baking, Crafts"
+              }
+            ]
+          },
+          {
+            "image": "/assets/images/elyse-k/kindahappy-characters/Zizi.png",
+            "title": "Zaneisha Grey",
+            "subtitle": "13 years old | 8th Grade",
+            "content": "Dramatic, outspoken, and convinced the world is out to get her, Zaneisha has a flair for making everything a little more complicated than it needs to be. She's clever, opinionated, and surprisingly determined, but between her unusual antics, germ-related worries, and attempts to reinvent herself, she's still figuring out who she really wants to be.",
+            "clientMeta": [
+              {
+                "metaContent": "Age:",
+                "metaName": "13 years old"
+              },
+              {
+                "metaContent": "Favorite Color:",
+                "metaName": "Mahogany"
+              },
+              {
+                "metaContent": "Hobbies:",
+                "metaName": "Singing, Fashion Design"
+              }
+            ]
+          },
+          {
+            "image": "/assets/images/elyse-k/kindahappy-characters/Eva.png",
+            "title": "Eva Lopez",
+            "subtitle": "13 years old | 8th Grade",
+            "content": "Sweet, optimistic, and always looking for the bright side, Eva has a naturally warm personality that makes her easy to be around. She's a social butterfly who loves connecting with people, but she's also learning that making new friends and being happy for others doesn't always mean leaving old friendships behind.",
+            "clientMeta": [
+              {
+                "metaContent": "Age:",
+                "metaName": "13 years old"
+              },
+              {
+                "metaContent": "Favorite Color:",
+                "metaName": "Yellow"
+              },
+              {
+                "metaContent": "Hobbies:",
+                "metaName": "Journalism, Shopping"
+              }
+            ]
+          }
+        ]
+      },
+      {
         "title": "Middle School Missionaries",
         "slug": "middle-school-missionaries",
         "image": "/assets/images/elyse-k/msm-cover.png",

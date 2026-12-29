@@ -19,7 +19,7 @@
   "aboutv2": {
     "title": "Learn about the book writer",
     "subtitle": "ABOUT AUTHOR",
-    "image": "/assets/images/elyse-k/author-pic.jpg",
+    "image": "/assets/images/elyse-k/newauthorpic.jpeg",
     "videoURL": "https://www.youtube.com/watch?v=ksImBkJNQt8",
     "description": "Prosperity Elyse is a confident and creative young author who loves God. She was homeschooled in Georgia, where she lives with her parents and three younger brothers. When she’s not writing or illustrating, you’ll find her sewing a new outfit, rollerskating, or dreaming up her next project.",
     "userinfo": [
@@ -37,7 +37,7 @@
       },
       {
         "title": "Favotie Music Genre:",
-        "subtitle": "’80s R&B Jazz"
+        "subtitle": "Jazz Rock"
       },
       {
         "title": "Favorite Book Genre:",
@@ -45,7 +45,7 @@
       },
       {
         "title": "Favorite Dessert:",
-        "subtitle": "Chocolate ice cream"
+        "subtitle": "Chocolate-chip cookies"
       }
     ]
   },

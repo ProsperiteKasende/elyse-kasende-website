@@ -56,7 +56,8 @@ function SubscribeForm({status, message, onValidated}) {
 
 const Hero = ({isBg}) => {
   const {herov1} = data;
-  const book = bookData.blog.blogList[2];
+  // CHANGE LATEST BOOK COVER LINK HERE!!
+  const book = bookData.blog.blogList[3];
   return (
     // <!-- ========== Hero section start ========== -->
     <section
